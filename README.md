@@ -20,11 +20,7 @@ Toutes les versions sont fixées dans [`Dockerfile`](Dockerfile), [`docker-compo
 
 ---
 
-## 2. Organisation du dépôt et répartition du travail (binôme)
-
-Projet réalisé en binôme :
-- **Membre 1 (Étapes B, C, D, E + Infrastructure Docker)** : collecte des données (B1/B2), nettoyage et stockage Apache Iceberg (C), analyses Spark SQL et visualisations (D), traitement par micro-lots Structured Streaming (E).
-- **Membre 2 (Étapes A, F, G)** : analyse critique de l'article (A), protocole de mesure et reproduction des expériences (F : sérialisation natif/`udf`/`pandas_udf`, `broadcast`, volume 1 an vs 5 ans, GC Time via Spark UI), vérifications automatisées et comparaison chiffrée avec l'article (G).
+## 2. Organisation du dépôt
 
 ### Arborescence
 
