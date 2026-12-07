@@ -1,4 +1,4 @@
-# INF 438 — Pipeline météorologique avec Apache Spark, PySpark et Apache Iceberg
+# Pipeline météorologique avec Apache Spark, PySpark et Apache Iceberg
 
 Pipeline ETL batch et temps quasi réel reproduisant et mettant à l'épreuve les résultats de l'article :
 > I. Borodii, I. Fedorovych, H. Osukhivska, D. Velychko et R. Butsii, *Comparative analysis of large data processing in Apache Spark using Java, Python and Scala*, CITI'2025, arXiv:2510.19012.
@@ -205,7 +205,7 @@ Open-Meteo renvoie les coordonnées du point de grille ERA5 le plus proche, qui 
 
 ---
 
-## 7. Interface pour les étapes F et G (partenaire)
+## 7. Interface pour les étapes F et G
 
 Les modules partagés dans `src/commun/` sont directement réutilisables pour les expériences et vérifications :
 - **Session Spark & Iceberg** : `from src.commun.spark_session import creer_spark_session` (accepte `extra_configs={"spark.sql.autoBroadcastJoinThreshold": "-1"}` pour la variante 2 sans `broadcast()`).
