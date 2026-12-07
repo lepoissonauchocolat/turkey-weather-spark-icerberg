@@ -1,0 +1,81 @@
+services:
+  spark:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: inf438-meteo-spark:3.5.1-iceberg-1.7.1
+    container_name: inf438_spark
+    working_dir: /app
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      - SPARK_MASTER=${SPARK_MASTER:-local[4]}
+      - SPARK_DRIVER_MEMORY=${SPARK_DRIVER_MEMORY:-2g}
+      - ICEBERG_WAREHOUSE=/app/warehouse
+      - PYTHONPATH=/app:/opt/spark/python:/opt/spark/python/lib/py4j-0.10.9.7-src.zip
+      - MPLBACKEND=Agg
+    ports:
+      # Spark UI (accessible sur http://localhost:4040 pendant l'exécution d'un job)
+      - "4040:4040"
+    volumes:
+      - .:/app
+    shm_size: "512m"
+    stdin_open: true
+    tty: true
+    command: ["sleep", "infinity"]
+
+  # Service dédié optionnel pour faire tourner le collecteur temps quasi réel (étape B2)
+  # Lancer avec : docker compose --profile streaming up -d collecteur-owm
+  collecteur-owm:
+    image: inf438-meteo-spark:3.5.1-iceberg-1.7.1
+    container_name: inf438_collecteur_owm
+    profiles: ["streaming"]
+    working_dir: /app
+    env_file:
+      - path: .env
+        required: true
+    environment:
+      - PYTHONPATH=/app
+    volumes:
+      - .:/app
+    command:
+      - python3
+      - -m
+      - src.collecte.collecte_openweathermap
+      - --interval-minutes
+      - "${OWM_INTERVAL_MINUTES:-12}"
+      - --duration-minutes
+      - "${OWM_DURATION_MINUTES:-180}"
+    restart: "no"
+
+  # Service dédié optionnel pour Structured Streaming (étape E)
+  # Lancer avec : docker compose --profile streaming up -d streaming-spark
+  streaming-spark:
+    image: inf438-meteo-spark:3.5.1-iceberg-1.7.1
+    container_name: inf438_streaming_spark
+    profiles: ["streaming"]
+    working_dir: /app
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      - SPARK_MASTER=${SPARK_MASTER:-local[4]}
+      - SPARK_DRIVER_MEMORY=${SPARK_DRIVER_MEMORY:-2g}
+      - ICEBERG_WAREHOUSE=/app/warehouse
+      - PYTHONPATH=/app:/opt/spark/python:/opt/spark/python/lib/py4j-0.10.9.7-src.zip
+    ports:
+      - "4041:4040"
+    volumes:
+      - .:/app
+    shm_size: "512m"
+    command:
+      - /opt/spark/bin/spark-submit
+      - --master
+      - "${SPARK_MASTER:-local[4]}"
+      - --driver-memory
+      - "${SPARK_DRIVER_MEMORY:-2g}"
+      - /app/src/streaming/pipeline_streaming.py
+      - --trigger-seconds
+      - "${STREAM_TRIGGER_SECONDS:-30}"
+    restart: unless-stopped

@@ -1,0 +1,8 @@
+ville_id,ville,ville_ascii,region,est_cotiere,population,nb_mesures,temp_moy_c,temp_min_c,temp_max_c,temp_ecart_type_c,hum_moy_pct,hum_min_pct,hum_max_pct,hum_ecart_type_pct,pres_moy_hpa,pres_min_hpa,pres_max_hpa,pres_ecart_type_hpa,vent_moy_kmh,vent_min_kmh,vent_max_kmh,vent_ecart_type_kmh
+1,Adana,Adana,Méditerranée,False,2270298,8784,20.27,3.8,41.6,8.26,68.46,11.0,100.0,21.2,1009.26,995.1,1026.5,6.38,8.33,0.0,35.5,4.56
+7,Antalya,Antalya,Méditerranée,True,2696249,8784,20.19,3.4,42.7,8.43,59.55,9.0,99.0,21.93,1006.21,992.8,1022.2,6.07,9.3,0.0,39.0,5.2
+2,Adıyaman,Adiyaman,Anatolie du Sud-Est,False,604978,8784,16.85,-5.1,40.6,11.05,51.08,5.0,100.0,24.6,935.55,922.4,951.1,5.28,7.54,0.0,44.3,4.75
+5,Amasya,Amasya,Mer Noire,False,339529,8784,15.07,-4.6,40.5,9.32,66.38,7.0,100.0,20.29,963.38,946.9,981.5,5.26,4.59,0.0,26.0,3.05
+6,Ankara,Ankara,Anatolie centrale,False,5803482,8784,13.64,-6.7,37.4,9.77,60.82,9.0,100.0,23.07,915.1,901.3,929.8,4.21,7.66,0.0,42.3,5.15
+3,Afyonkarahisar,Afyonkarahisar,Égée,False,751344,8784,12.51,-7.1,35.9,9.75,61.93,8.0,100.0,23.77,901.15,887.2,913.9,3.95,7.66,0.0,30.3,4.72
+4,Ağrı,Agri,Anatolie orientale,False,511238,8784,8.93,-22.6,34.4,10.81,64.61,6.0,100.0,21.66,837.23,822.5,848.0,3.88,5.22,0.0,32.3,3.92

@@ -1,0 +1,46 @@
+{
+  "seuils_coherence": {
+    "temp_min_c": -50.0,
+    "temp_max_c": 55.0,
+    "humidite_min_pct": 0.0,
+    "humidite_max_pct": 100.0,
+    "pression_min_hpa": 750.0,
+    "pression_max_hpa": 1060.0,
+    "vent_min_kmh": 0.0,
+    "vent_max_kmh": 250.0,
+    "vent_dir_min_deg": 0.0,
+    "vent_dir_max_deg": 360.0
+  },
+  "seuils_categorie_c": {
+    "Froid": "< 10.0 °C",
+    "Tempéré": "[10.0 °C, 25.0 °C[",
+    "Chaud": ">= 25.0 °C"
+  },
+  "annee_filtre": 2024,
+  "nb_villes": 81,
+  "audit_qualite": {
+    "lignes_brutes": 61488,
+    "supprimees_nulles": 0,
+    "supprimees_doublons": 0,
+    "supprimees_aberrantes": 0,
+    "lignes_finales_meteo_horaire": 61488,
+    "taux_conservation_pct": 100.0
+  },
+  "comparaison_jointure": {
+    "lignes_meteo_horaire": 61488,
+    "lignes_jointure_exacte_lat_lng_api": 0,
+    "lignes_perdues_lat_lng_api": 61488,
+    "lignes_jointure_ville_id": 61488,
+    "lignes_perdues_ville_id": 0
+  },
+  "repartition_categories_temperature": {
+    "Froid": 20162,
+    "Chaud": 12991,
+    "Tempéré": 28335
+  },
+  "durees_secondes": {
+    "tache_1_villes": 5.11,
+    "tache_2_meteo_horaire": 8.62,
+    "tache_3_meteo_horaire_villes": 13.47
+  }
+}

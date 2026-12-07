@@ -1,0 +1,5 @@
+,Température (°C),Humidité (%),Pression (hPa),Vent (km/h)
+Température (°C),1.0,-0.626,0.3194,0.2748
+Humidité (%),-0.626,1.0,0.03,-0.3627
+Pression (hPa),0.3194,0.03,1.0,0.1612
+Vent (km/h),0.2748,-0.3627,0.1612,1.0

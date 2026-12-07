@@ -1,0 +1,82 @@
+ville_id,nom,nom_ascii,latitude,longitude,region,population,est_cotiere
+1,Adana,Adana,37.0000,35.3213,Méditerranée,2270298,false
+2,Adıyaman,Adiyaman,37.7648,38.2786,Anatolie du Sud-Est,604978,false
+3,Afyonkarahisar,Afyonkarahisar,38.7507,30.5567,Égée,751344,false
+4,Ağrı,Agri,39.7191,43.0503,Anatolie orientale,511238,false
+5,Amasya,Amasya,40.6499,35.8353,Mer Noire,339529,false
+6,Ankara,Ankara,39.9334,32.8597,Anatolie centrale,5803482,false
+7,Antalya,Antalya,36.8969,30.7133,Méditerranée,2696249,true
+8,Artvin,Artvin,41.1828,41.8183,Mer Noire,172356,false
+9,Aydın,Aydin,37.8560,27.8416,Égée,1161702,false
+10,Balıkesir,Balikesir,39.6484,27.8826,Marmara,1273519,false
+11,Bilecik,Bilecik,40.1451,29.9799,Marmara,228058,false
+12,Bingöl,Bingol,38.8855,40.4966,Anatolie orientale,285655,false
+13,Bitlis,Bitlis,38.4006,42.1095,Anatolie orientale,359747,false
+14,Bolu,Bolu,40.7350,31.6061,Mer Noire,324789,false
+15,Burdur,Burdur,37.7203,30.2908,Méditerranée,277452,false
+16,Bursa,Bursa,40.1885,29.0610,Marmara,3214571,false
+17,Çanakkale,Canakkale,40.1553,26.4142,Marmara,570499,true
+18,Çankırı,Cankiri,40.6013,33.6134,Anatolie centrale,205501,false
+19,Çorum,Corum,40.5506,34.9556,Mer Noire,528351,false
+20,Denizli,Denizli,37.7765,29.0864,Égée,1059082,false
+21,Diyarbakır,Diyarbakir,37.9144,40.2306,Anatolie du Sud-Est,1818133,false
+22,Edirne,Edirne,41.6771,26.5557,Marmara,419913,false
+23,Elazığ,Elazig,38.6810,39.2264,Anatolie orientale,604411,false
+24,Erzincan,Erzincan,39.7500,39.5000,Anatolie orientale,243399,false
+25,Erzurum,Erzurum,39.9043,41.2679,Anatolie orientale,749993,false
+26,Eskişehir,Eskisehir,39.7767,30.5206,Anatolie centrale,915418,false
+27,Gaziantep,Gaziantep,37.0662,37.3833,Anatolie du Sud-Est,2164134,false
+28,Giresun,Giresun,40.9128,38.3895,Mer Noire,461712,true
+29,Gümüşhane,Gumushane,40.4603,39.4814,Mer Noire,148539,false
+30,Hakkâri,Hakkari,37.5833,43.7333,Anatolie orientale,287625,false
+31,Hatay,Hatay,36.2023,36.1613,Méditerranée,1544640,false
+32,Isparta,Isparta,37.7648,30.5566,Méditerranée,449777,false
+33,Mersin,Mersin,36.8121,34.6415,Méditerranée,1938389,true
+34,İstanbul,Istanbul,41.0082,28.9784,Marmara,15655924,true
+35,İzmir,Izmir,38.4237,27.1428,Égée,4479525,true
+36,Kars,Kars,40.6013,43.0975,Anatolie orientale,278335,false
+37,Kastamonu,Kastamonu,41.3887,33.7827,Mer Noire,388990,false
+38,Kayseri,Kayseri,38.7312,35.4787,Anatolie centrale,1445683,false
+39,Kırklareli,Kirklareli,41.7333,27.2167,Marmara,377156,false
+40,Kırşehir,Kirsehir,39.1425,34.1709,Anatolie centrale,247179,false
+41,Kocaeli,Kocaeli,40.7654,29.9408,Marmara,2102907,true
+42,Konya,Konya,37.8746,32.4932,Anatolie centrale,2320241,false
+43,Kütahya,Kutahya,39.4167,29.9833,Égée,575674,false
+44,Malatya,Malatya,38.3552,38.3095,Anatolie orientale,742725,false
+45,Manisa,Manisa,38.6191,27.4289,Égée,1475716,false
+46,Kahramanmaraş,Kahramanmaras,37.5858,36.9371,Méditerranée,1116618,false
+47,Mardin,Mardin,37.3212,40.7245,Anatolie du Sud-Est,888874,false
+48,Muğla,Mugla,37.2153,28.3636,Égée,1066736,false
+49,Muş,Mus,38.7432,41.5064,Anatolie orientale,399879,false
+50,Nevşehir,Nevsehir,38.6244,34.7239,Anatolie centrale,315994,false
+51,Niğde,Nigde,37.9667,34.6833,Anatolie centrale,377080,false
+52,Ordu,Ordu,40.9839,37.8764,Mer Noire,775800,true
+53,Rize,Rize,41.0201,40.5234,Mer Noire,350506,true
+54,Sakarya,Sakarya,40.7731,30.3948,Marmara,1098115,false
+55,Samsun,Samsun,41.2867,36.3300,Mer Noire,1377546,true
+56,Siirt,Siirt,37.9333,41.9500,Anatolie du Sud-Est,347412,false
+57,Sinop,Sinop,42.0231,35.1531,Mer Noire,229716,true
+58,Sivas,Sivas,39.7477,37.0179,Anatolie centrale,650401,false
+59,Tekirdağ,Tekirdag,40.9833,27.5167,Marmara,1167059,true
+60,Tokat,Tokat,40.3167,36.5500,Mer Noire,606934,false
+61,Trabzon,Trabzon,41.0027,39.7168,Mer Noire,824352,true
+62,Tunceli,Tunceli,39.1079,39.5401,Anatolie orientale,89317,false
+63,Şanlıurfa,Sanliurfa,37.1674,38.7955,Anatolie du Sud-Est,2213964,false
+64,Uşak,Usak,38.6823,29.4082,Égée,377001,false
+65,Van,Van,38.4891,43.4089,Anatolie orientale,1127612,false
+66,Yozgat,Yozgat,39.8181,34.8147,Anatolie centrale,420699,false
+67,Zonguldak,Zonguldak,41.4564,31.7987,Mer Noire,591492,true
+68,Aksaray,Aksaray,38.3687,34.0370,Anatolie centrale,438504,false
+69,Bayburt,Bayburt,40.2552,40.2249,Mer Noire,86047,false
+70,Karaman,Karaman,37.1759,33.2287,Anatolie centrale,263960,false
+71,Kırıkkale,Kirikkale,39.8468,33.5153,Anatolie centrale,285744,false
+72,Batman,Batman,37.8812,41.1351,Anatolie du Sud-Est,647205,false
+73,Şırnak,Sirnak,37.5164,42.4611,Anatolie du Sud-Est,570745,false
+74,Bartın,Bartin,41.6344,32.3375,Mer Noire,207238,false
+75,Ardahan,Ardahan,41.1105,42.7022,Anatolie orientale,92819,false
+76,Iğdır,Igdir,39.9167,44.0333,Anatolie orientale,209738,false
+77,Yalova,Yalova,40.6500,29.2667,Marmara,304780,true
+78,Karabük,Karabuk,41.2061,32.6204,Mer Noire,255242,false
+79,Kilis,Kilis,36.7184,37.1212,Anatolie du Sud-Est,155179,false
+80,Osmaniye,Osmaniye,37.0742,36.2478,Méditerranée,557666,false
+81,Düzce,Duzce,40.8438,31.1565,Mer Noire,409865,false

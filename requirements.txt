@@ -1,0 +1,11 @@
+# Dépendances Python avec versions figées compatibles Python 3.8 (image apache/spark:3.5.1)
+# Note : PySpark 3.5.1 est déjà intégré dans /opt/spark/python de l'image officielle.
+requests==2.32.3
+python-dotenv==1.0.1
+numpy==1.24.4
+pandas==2.0.3
+pyarrow==16.1.0
+matplotlib==3.7.5
+seaborn==0.13.2
+openpyxl==3.1.5
+pytest==8.3.3

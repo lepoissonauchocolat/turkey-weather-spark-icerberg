@@ -1,0 +1,43 @@
+# Secrets et environnement local
+.env
+*.env.local
+
+# Fichiers d'énoncé / article de référence (ne pas publier)
+Projet6.pdf
+Article6 2.pdf
+
+# Fichiers métadonnées Windows/WSL
+*:Zone.Identifier
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# Données brutes volumineuses, flux en cours, checkpoints et entrepôt Iceberg
+# (Reconstructibles automatiquement en suivant le README ; les échantillons dans echantillons/ sont versionnés)
+donnees/brut/open_meteo/*.csv
+donnees/brut/open_meteo/*.tmp
+donnees/brut/open_meteo/_metadonnees_b1.json
+flux/entree/*.json
+flux/entree/*.tmp
+flux/checkpoint/*
+warehouse/*
+!flux/checkpoint/.gitkeep
+!warehouse/.gitkeep
+metastore_db/
+derby.log
+spark-warehouse/
+
+# Conserver l'arborescence vide dans Git
+!donnees/brut/open_meteo/.gitkeep
+!flux/entree/.gitkeep
+!resultats/analyses/.gitkeep
+!resultats/visualisations/.gitkeep
+!resultats/mesures/.gitkeep
+!echantillons/.gitkeep

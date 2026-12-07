@@ -1,0 +1,143 @@
+{
+  "villes_reference": {
+    "fichier": "villes_turquie.csv",
+    "nb_lignes": 81,
+    "volume_ko": 4.94
+  },
+  "open_meteo_b1": {
+    "nb_fichiers_csv": 7,
+    "nb_lignes_donnees": 306936,
+    "volume_octets": 29558867,
+    "volume_mo": 28.19,
+    "unites_temperature": [
+      "°C"
+    ],
+    "unites_vent": [
+      "km/h"
+    ],
+    "coordonnees": {
+      "nb_villes_analysees": 7,
+      "nb_correspondances_exactes": 0,
+      "nb_villes_decalees": 7,
+      "distance_min_km": 2.308,
+      "distance_mediane_km": 3.96,
+      "distance_moyenne_km": 4.088,
+      "distance_max_km": 5.675,
+      "exemples_plus_grands_ecarts": [
+        {
+          "ville_id": 6,
+          "ville_nom": "Ankara",
+          "lat_demandee": 39.9334,
+          "lng_demandee": 32.8597,
+          "lat_api": 39.964848,
+          "lng_api": 32.807262,
+          "delta_lat": 0.031448,
+          "delta_lng": 0.052438,
+          "distance_km": 5.675,
+          "exact": false
+        },
+        {
+          "ville_id": 1,
+          "ville_nom": "Adana",
+          "lat_demandee": 37.0,
+          "lng_demandee": 35.3213,
+          "lat_api": 37.012302,
+          "lng_api": 35.26385,
+          "delta_lat": 0.012302,
+          "delta_lng": 0.05745,
+          "distance_km": 5.282,
+          "exact": false
+        },
+        {
+          "ville_id": 7,
+          "ville_nom": "Antalya",
+          "lat_demandee": 36.8969,
+          "lng_demandee": 30.7133,
+          "lat_api": 36.942,
+          "lng_api": 30.711464,
+          "delta_lat": 0.0451,
+          "delta_lng": 0.001836,
+          "distance_km": 5.018,
+          "exact": false
+        },
+        {
+          "ville_id": 4,
+          "ville_nom": "Ağrı",
+          "lat_demandee": 39.7191,
+          "lng_demandee": 43.0503,
+          "lat_api": 39.753952,
+          "lng_api": 43.059807,
+          "delta_lat": 0.034852,
+          "delta_lng": 0.009507,
+          "distance_km": 3.96,
+          "exact": false
+        },
+        {
+          "ville_id": 2,
+          "ville_nom": "Adıyaman",
+          "lat_demandee": 37.7648,
+          "lng_demandee": 38.2786,
+          "lat_api": 37.785587,
+          "lng_api": 38.313255,
+          "delta_lat": 0.020787,
+          "delta_lng": 0.034655,
+          "distance_km": 3.824,
+          "exact": false
+        },
+        {
+          "ville_id": 3,
+          "ville_nom": "Afyonkarahisar",
+          "lat_demandee": 38.7507,
+          "lng_demandee": 30.5567,
+          "lat_api": 38.76977,
+          "lng_api": 30.572987,
+          "delta_lat": 0.01907,
+          "delta_lng": 0.016287,
+          "distance_km": 2.548,
+          "exact": false
+        },
+        {
+          "ville_id": 5,
+          "ville_nom": "Amasya",
+          "lat_demandee": 40.6499,
+          "lng_demandee": 35.8353,
+          "lat_api": 40.667835,
+          "lng_api": 35.82153,
+          "delta_lat": 0.017935,
+          "delta_lng": 0.01377,
+          "distance_km": 2.308,
+          "exact": false
+        }
+      ]
+    }
+  },
+  "openweathermap_b2": {
+    "nb_fichiers_json": 12,
+    "nb_lignes_mesures": 12,
+    "nb_villes_distinctes": 12,
+    "villes": [
+      "Adana",
+      "Ankara",
+      "Antalya",
+      "Bursa",
+      "Diyarbakır",
+      "Erzurum",
+      "Gaziantep",
+      "Konya",
+      "Samsun",
+      "Trabzon",
+      "İstanbul",
+      "İzmir"
+    ],
+    "volume_octets": 7272,
+    "volume_ko": 7.1,
+    "unites_temperature": [
+      "K"
+    ],
+    "unites_vent": [
+      "m/s"
+    ],
+    "premiere_collecte_utc": "2026-12-07T16:44:45Z",
+    "derniere_collecte_utc": "2026-12-07T16:44:49Z"
+  }
+}
