@@ -12,12 +12,16 @@ services:
     environment:
       - SPARK_MASTER=${SPARK_MASTER:-local[4]}
       - SPARK_DRIVER_MEMORY=${SPARK_DRIVER_MEMORY:-2g}
+      - OPENWEATHERMAP_API_KEY=${OPENWEATHERMAP_API_KEY}
       - ICEBERG_WAREHOUSE=/app/warehouse
       - PYTHONPATH=/app:/opt/spark/python:/opt/spark/python/lib/py4j-0.10.9.7-src.zip
       - MPLBACKEND=Agg
+      - SPARK_EVENTLOG_ENABLED=true
+      - SPARK_EVENTLOG_DIR=file:///app/resultats/spark-events
     ports:
       # Spark UI (accessible sur http://localhost:4040 pendant l'exécution d'un job)
       - "4040:4040"
+      - "18080:18080"
     volumes:
       - .:/app
     shm_size: "512m"

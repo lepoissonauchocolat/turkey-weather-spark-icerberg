@@ -51,6 +51,8 @@ def creer_spark_session(
         .config("spark.driver.memory", mem_eff)
         .config("spark.driver.bindAddress", "0.0.0.0")
         .config("spark.ui.port", os.getenv("SPARK_UI_PORT", "4040"))
+         .config("spark.eventLog.enabled", "true")
+        .config("spark.eventLog.dir", "file:///app/resultats/spark-events")
     )
 
     if extra_configs:

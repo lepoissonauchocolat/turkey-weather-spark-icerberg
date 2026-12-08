@@ -128,11 +128,8 @@ def executer_etape_c(
             df_meteo_horaire.repartition(8, "date_mesure")
             .sortWithinPartitions("date_mesure", "ville_id", "horodatage")
             .writeTo(TABLE_METEO_HORAIRE)
-            .tableProperty("write.parquet.row-group-size-bytes", "8388608")
-            .tableProperty("write.parquet.page-size-bytes", "65536")
-            .tableProperty("write.distribution-mode", "none")
-            .partitionedBy("date_mesure")
-            .createOrReplace()
+            
+            .append()
         )
     finally:
         df_canon.unpersist()
@@ -147,7 +144,9 @@ def executer_etape_c(
     # -------------------------------------------------------------------------
     # Vérification critique : jointure exacte sur (lat_api, lng_api) vs `ville_id`
     # -------------------------------------------------------------------------
-    df_horaire_lu = spark.table(TABLE_METEO_HORAIRE)
+    df_horaire_lu = spark.table(TABLE_METEO_HORAIRE).filter(
+    F.year("date_mesure") == annee_filtre
+) if annee_filtre is not None else spark.table(TABLE_METEO_HORAIRE)
     df_villes_lu = spark.table(TABLE_VILLES)
 
     nb_jointure_coord_exacte = df_horaire_lu.join(
@@ -184,18 +183,17 @@ def executer_etape_c(
         how="inner",
     )
 
-    # Tri sur (date_mesure, ville) + buffers Parquet 8 Mo + writer clustérisé (1 fichier ouvert/tâche)
+    
+    # Tri sur (date_mesure, ville) + buffers Parquet
     logger.info("Écriture partitionnée de %s (date_mesure, ville)...", TABLE_METEO_HORAIRE_VILLES)
     (
-        df_joint.repartition(8, "date_mesure")
+        df_joint.repartition(64, "date_mesure", "ville")
         .sortWithinPartitions("date_mesure", "ville", "horodatage")
         .writeTo(TABLE_METEO_HORAIRE_VILLES)
-        .tableProperty("write.parquet.row-group-size-bytes", "8388608")
-        .tableProperty("write.parquet.page-size-bytes", "65536")
-        .tableProperty("write.distribution-mode", "none")
-        .partitionedBy("date_mesure", "ville")
-        .createOrReplace()
+        
+        .append()
     )
+
     nb_jointure_ville_id = spark.table(TABLE_METEO_HORAIRE_VILLES).count()
     duree_jointure = round(time.perf_counter() - t2, 2)
     logger.info(

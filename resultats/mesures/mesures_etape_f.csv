@@ -1,0 +1,12 @@
+tache,variante,volume,premiere_execution_s,mediane_5_executions_s,gc_time_s
+F1,Spark natif,2024,0.569,0.199,
+F1,Python UDF,2024,1.026,0.600,
+F1,Pandas UDF,2024,0.709,0.417,
+F2,Sans broadcast,2024,1.974,0.843,
+F2,Avec broadcast,2024,0.706,0.646,
+T1,Chargement des villes,2024,1.418,0.182,
+T2,Chargement des mesures,2024,5.064,3.837,
+T3,Jointure et écriture,2024,1.556,1.321,
+T1,Chargement des villes,2020-2024,0.118,0.118,
+T2,Chargement des mesures,2020-2024,10.163,10.163,
+T3,Jointure et écriture,2020-2024,3.638,3.573,

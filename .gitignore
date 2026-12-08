@@ -41,3 +41,8 @@ spark-warehouse/
 !resultats/visualisations/.gitkeep
 !resultats/mesures/.gitkeep
 !echantillons/.gitkeep
+
+# Journaux locaux et fichiers temporaires de benchmark
+*.log
+resultats/spark-events/
+src/nettoyage/pipeline_nettoyage_backup.py

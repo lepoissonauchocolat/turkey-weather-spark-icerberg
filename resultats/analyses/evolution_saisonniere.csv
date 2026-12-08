@@ -1,25 +1,29 @@
 saison,region,temp_moy_c,temp_min_c,temp_max_c,hum_moy_pct,vent_moy_kmh
-Hiver,Anatolie centrale,3.74,-6.7,17.1,77.28,6.98
-Hiver,Anatolie du Sud-Est,5.25,-5.1,14.8,73.57,6.16
-Hiver,Anatolie orientale,-2.73,-22.6,9.0,75.95,4.27
-Hiver,Mer Noire,5.86,-4.6,18.8,72.59,4.4
-Hiver,Méditerranée,11.63,3.4,21.2,73.64,8.95
-Hiver,Égée,2.9,-7.1,16.4,78.91,7.14
-Printemps,Anatolie centrale,12.56,-3.9,32.6,60.6,8.05
-Printemps,Anatolie du Sud-Est,14.41,-2.6,31.0,61.12,6.9
-Printemps,Anatolie orientale,8.1,-8.3,26.6,65.91,5.4
-Printemps,Mer Noire,14.28,-0.4,34.7,65.24,4.67
-Printemps,Méditerranée,18.25,4.9,34.6,66.96,8.58
-Printemps,Égée,11.4,-4.4,28.4,61.58,8.35
-Été,Anatolie centrale,24.79,10.5,37.4,44.7,8.97
-Été,Anatolie du Sud-Est,30.57,15.0,40.6,24.57,9.83
-Été,Anatolie orientale,21.1,6.3,34.4,51.48,6.45
-Été,Mer Noire,25.41,13.4,40.5,57.47,5.2
-Été,Méditerranée,30.09,15.7,42.7,57.4,8.73
-Été,Égée,23.5,10.9,35.9,46.71,8.25
-Automne,Anatolie centrale,13.34,-4.4,32.1,60.86,6.61
-Automne,Anatolie du Sud-Est,17.04,-4.6,35.4,45.24,7.23
-Automne,Anatolie orientale,9.11,-7.9,33.3,65.22,4.76
-Automne,Mer Noire,14.61,-4.0,35.0,70.34,4.09
-Automne,Méditerranée,20.88,4.6,38.0,58.05,8.99
-Automne,Égée,12.13,-6.6,30.2,60.69,6.88
+Hiver,Anatolie centrale,2.19,-23.7,19.8,72.75,8.52
+Hiver,Anatolie du Sud-Est,4.82,-18.1,21.8,71.66,7.7
+Hiver,Anatolie orientale,-1.05,-29.3,15.5,70.55,5.32
+Hiver,Marmara,7.36,-15.1,23.6,78.04,10.41
+Hiver,Mer Noire,5.29,-28.1,24.1,72.87,7.55
+Hiver,Méditerranée,8.76,-12.2,27.4,69.61,7.76
+Hiver,Égée,6.47,-22.7,23.7,74.34,7.7
+Printemps,Anatolie centrale,10.69,-19.1,34.4,59.26,9.79
+Printemps,Anatolie du Sud-Est,14.31,-7.5,38.7,58.23,8.96
+Printemps,Anatolie orientale,8.95,-19.7,35.0,63.57,6.51
+Printemps,Marmara,12.66,-8.8,37.5,72.78,9.88
+Printemps,Mer Noire,11.35,-17.7,36.6,73.25,7.41
+Printemps,Méditerranée,15.58,-9.5,41.0,63.85,8.36
+Printemps,Égée,13.5,-14.4,39.4,60.83,8.1
+Été,Anatolie centrale,22.62,4.5,41.3,46.97,9.9
+Été,Anatolie du Sud-Est,29.17,9.6,45.9,28.98,10.35
+Été,Anatolie orientale,22.77,2.3,42.2,42.4,7.19
+Été,Marmara,24.37,5.9,42.3,64.59,10.64
+Été,Mer Noire,22.16,2.8,42.3,71.46,7.09
+Été,Méditerranée,26.93,6.8,46.1,56.25,9.21
+Été,Égée,25.87,4.9,44.9,46.17,8.61
+Automne,Anatolie centrale,13.59,-11.9,38.2,57.43,8.27
+Automne,Anatolie du Sud-Est,18.51,-7.9,42.6,46.24,7.92
+Automne,Anatolie orientale,12.59,-17.9,38.8,55.44,5.81
+Automne,Marmara,16.62,-3.8,36.9,71.89,10.11
+Automne,Mer Noire,15.02,-16.5,41.7,72.76,6.81
+Automne,Méditerranée,19.9,-5.0,44.4,57.48,7.53
+Automne,Égée,17.07,-6.6,40.7,57.61,7.43

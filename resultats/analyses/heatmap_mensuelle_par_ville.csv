@@ -1,85 +1,973 @@
 ville_id,ville,region,population,mois,temp_moy_c
-6,Ankara,Anatolie centrale,5803482,1,2.49
-6,Ankara,Anatolie centrale,5803482,2,5.43
-6,Ankara,Anatolie centrale,5803482,3,7.09
-6,Ankara,Anatolie centrale,5803482,4,15.63
-6,Ankara,Anatolie centrale,5803482,5,15.06
-6,Ankara,Anatolie centrale,5803482,6,24.25
-6,Ankara,Anatolie centrale,5803482,7,24.95
-6,Ankara,Anatolie centrale,5803482,8,25.14
-6,Ankara,Anatolie centrale,5803482,9,20.61
-6,Ankara,Anatolie centrale,5803482,10,13.15
-6,Ankara,Anatolie centrale,5803482,11,6.27
-6,Ankara,Anatolie centrale,5803482,12,3.41
-2,Adıyaman,Anatolie du Sud-Est,604978,1,4.94
-2,Adıyaman,Anatolie du Sud-Est,604978,2,6.09
-2,Adıyaman,Anatolie du Sud-Est,604978,3,8.09
-2,Adıyaman,Anatolie du Sud-Est,604978,4,17.02
-2,Adıyaman,Anatolie du Sud-Est,604978,5,18.2
-2,Adıyaman,Anatolie du Sud-Est,604978,6,29.61
-2,Adıyaman,Anatolie du Sud-Est,604978,7,31.04
-2,Adıyaman,Anatolie du Sud-Est,604978,8,31.03
-2,Adıyaman,Anatolie du Sud-Est,604978,9,24.63
-2,Adıyaman,Anatolie du Sud-Est,604978,10,17.22
-2,Adıyaman,Anatolie du Sud-Est,604978,11,9.28
-2,Adıyaman,Anatolie du Sud-Est,604978,12,4.77
-4,Ağrı,Anatolie orientale,511238,1,-2.76
-4,Ağrı,Anatolie orientale,511238,2,-2.08
-4,Ağrı,Anatolie orientale,511238,3,1.69
-4,Ağrı,Anatolie orientale,511238,4,11.15
-4,Ağrı,Anatolie orientale,511238,5,11.55
-4,Ağrı,Anatolie orientale,511238,6,19.01
-4,Ağrı,Anatolie orientale,511238,7,21.09
-4,Ağrı,Anatolie orientale,511238,8,23.13
-4,Ağrı,Anatolie orientale,511238,9,17.27
-4,Ağrı,Anatolie orientale,511238,10,8.01
-4,Ağrı,Anatolie orientale,511238,11,2.1
-4,Ağrı,Anatolie orientale,511238,12,-3.3
-5,Amasya,Mer Noire,339529,1,4.56
-5,Amasya,Mer Noire,339529,2,7.75
-5,Amasya,Mer Noire,339529,3,9.2
-5,Amasya,Mer Noire,339529,4,17.32
-5,Amasya,Mer Noire,339529,5,16.43
-5,Amasya,Mer Noire,339529,6,24.81
-5,Amasya,Mer Noire,339529,7,25.84
-5,Amasya,Mer Noire,339529,8,25.56
-5,Amasya,Mer Noire,339529,9,21.91
-5,Amasya,Mer Noire,339529,10,14.58
-5,Amasya,Mer Noire,339529,11,7.35
-5,Amasya,Mer Noire,339529,12,5.38
-1,Adana,Méditerranée,2270298,1,11.23
-1,Adana,Méditerranée,2270298,2,12.04
-1,Adana,Méditerranée,2270298,3,14.02
-1,Adana,Méditerranée,2270298,4,20.42
-1,Adana,Méditerranée,2270298,5,20.92
-1,Adana,Méditerranée,2270298,6,29.03
-1,Adana,Méditerranée,2270298,7,30.35
-1,Adana,Méditerranée,2270298,8,30.07
-1,Adana,Méditerranée,2270298,9,26.43
-1,Adana,Méditerranée,2270298,10,21.89
-1,Adana,Méditerranée,2270298,11,15.48
-1,Adana,Méditerranée,2270298,12,11.2
-7,Antalya,Méditerranée,2696249,1,11.74
-7,Antalya,Méditerranée,2696249,2,11.74
-7,Antalya,Méditerranée,2696249,3,13.5
-7,Antalya,Méditerranée,2696249,4,19.57
-7,Antalya,Méditerranée,2696249,5,21.21
-7,Antalya,Méditerranée,2696249,6,29.57
-7,Antalya,Méditerranée,2696249,7,31.43
-7,Antalya,Méditerranée,2696249,8,30.02
-7,Antalya,Méditerranée,2696249,9,25.42
-7,Antalya,Méditerranée,2696249,10,21.16
-7,Antalya,Méditerranée,2696249,11,14.84
-7,Antalya,Méditerranée,2696249,12,11.84
-3,Afyonkarahisar,Égée,751344,1,1.8
-3,Afyonkarahisar,Égée,751344,2,3.83
-3,Afyonkarahisar,Égée,751344,3,5.95
-3,Afyonkarahisar,Égée,751344,4,14.23
-3,Afyonkarahisar,Égée,751344,5,14.1
-3,Afyonkarahisar,Égée,751344,6,23.19
-3,Afyonkarahisar,Égée,751344,7,23.65
-3,Afyonkarahisar,Égée,751344,8,23.64
-3,Afyonkarahisar,Égée,751344,9,18.67
-3,Afyonkarahisar,Égée,751344,10,12.5
-3,Afyonkarahisar,Égée,751344,11,5.22
-3,Afyonkarahisar,Égée,751344,12,3.12
+68,Aksaray,Anatolie centrale,438504,1,1.41
+68,Aksaray,Anatolie centrale,438504,2,2.54
+68,Aksaray,Anatolie centrale,438504,3,5.61
+68,Aksaray,Anatolie centrale,438504,4,12.61
+68,Aksaray,Anatolie centrale,438504,5,16.14
+68,Aksaray,Anatolie centrale,438504,6,20.94
+68,Aksaray,Anatolie centrale,438504,7,24.61
+68,Aksaray,Anatolie centrale,438504,8,25.58
+68,Aksaray,Anatolie centrale,438504,9,20.45
+68,Aksaray,Anatolie centrale,438504,10,14.38
+68,Aksaray,Anatolie centrale,438504,11,8.07
+68,Aksaray,Anatolie centrale,438504,12,4.12
+6,Ankara,Anatolie centrale,5803482,1,1.26
+6,Ankara,Anatolie centrale,5803482,2,3.08
+6,Ankara,Anatolie centrale,5803482,3,5.62
+6,Ankara,Anatolie centrale,5803482,4,12.11
+6,Ankara,Anatolie centrale,5803482,5,15.97
+6,Ankara,Anatolie centrale,5803482,6,20.33
+6,Ankara,Anatolie centrale,5803482,7,24.25
+6,Ankara,Anatolie centrale,5803482,8,25.47
+6,Ankara,Anatolie centrale,5803482,9,20.24
+6,Ankara,Anatolie centrale,5803482,10,14.14
+6,Ankara,Anatolie centrale,5803482,11,7.8
+6,Ankara,Anatolie centrale,5803482,12,4.2
+26,Eskişehir,Anatolie centrale,915418,1,1.16
+26,Eskişehir,Anatolie centrale,915418,2,3.06
+26,Eskişehir,Anatolie centrale,915418,3,4.9
+26,Eskişehir,Anatolie centrale,915418,4,11.04
+26,Eskişehir,Anatolie centrale,915418,5,15.03
+26,Eskişehir,Anatolie centrale,915418,6,19.28
+26,Eskişehir,Anatolie centrale,915418,7,22.62
+26,Eskişehir,Anatolie centrale,915418,8,23.28
+26,Eskişehir,Anatolie centrale,915418,9,18.72
+26,Eskişehir,Anatolie centrale,915418,10,13.15
+26,Eskişehir,Anatolie centrale,915418,11,7.4
+26,Eskişehir,Anatolie centrale,915418,12,4.16
+70,Karaman,Anatolie centrale,263960,1,1.83
+70,Karaman,Anatolie centrale,263960,2,2.32
+70,Karaman,Anatolie centrale,263960,3,5.61
+70,Karaman,Anatolie centrale,263960,4,12.68
+70,Karaman,Anatolie centrale,263960,5,16.42
+70,Karaman,Anatolie centrale,263960,6,21.06
+70,Karaman,Anatolie centrale,263960,7,24.31
+70,Karaman,Anatolie centrale,263960,8,25.0
+70,Karaman,Anatolie centrale,263960,9,20.45
+70,Karaman,Anatolie centrale,263960,10,14.66
+70,Karaman,Anatolie centrale,263960,11,8.19
+70,Karaman,Anatolie centrale,263960,12,4.91
+38,Kayseri,Anatolie centrale,1445683,1,1.27
+38,Kayseri,Anatolie centrale,1445683,2,1.78
+38,Kayseri,Anatolie centrale,1445683,3,5.04
+38,Kayseri,Anatolie centrale,1445683,4,11.9
+38,Kayseri,Anatolie centrale,1445683,5,15.34
+38,Kayseri,Anatolie centrale,1445683,6,20.21
+38,Kayseri,Anatolie centrale,1445683,7,23.7
+38,Kayseri,Anatolie centrale,1445683,8,24.64
+38,Kayseri,Anatolie centrale,1445683,9,20.27
+38,Kayseri,Anatolie centrale,1445683,10,14.13
+38,Kayseri,Anatolie centrale,1445683,11,7.55
+38,Kayseri,Anatolie centrale,1445683,12,3.78
+42,Konya,Anatolie centrale,2320241,1,1.78
+42,Konya,Anatolie centrale,2320241,2,2.54
+42,Konya,Anatolie centrale,2320241,3,5.85
+42,Konya,Anatolie centrale,2320241,4,13.11
+42,Konya,Anatolie centrale,2320241,5,16.73
+42,Konya,Anatolie centrale,2320241,6,21.3
+42,Konya,Anatolie centrale,2320241,7,25.08
+42,Konya,Anatolie centrale,2320241,8,25.9
+42,Konya,Anatolie centrale,2320241,9,20.61
+42,Konya,Anatolie centrale,2320241,10,14.63
+42,Konya,Anatolie centrale,2320241,11,8.35
+42,Konya,Anatolie centrale,2320241,12,4.37
+71,Kırıkkale,Anatolie centrale,285744,1,1.34
+71,Kırıkkale,Anatolie centrale,285744,2,3.29
+71,Kırıkkale,Anatolie centrale,285744,3,6.15
+71,Kırıkkale,Anatolie centrale,285744,4,12.83
+71,Kırıkkale,Anatolie centrale,285744,5,16.87
+71,Kırıkkale,Anatolie centrale,285744,6,21.56
+71,Kırıkkale,Anatolie centrale,285744,7,25.12
+71,Kırıkkale,Anatolie centrale,285744,8,26.01
+71,Kırıkkale,Anatolie centrale,285744,9,20.76
+71,Kırıkkale,Anatolie centrale,285744,10,14.72
+71,Kırıkkale,Anatolie centrale,285744,11,7.92
+71,Kırıkkale,Anatolie centrale,285744,12,3.82
+40,Kırşehir,Anatolie centrale,247179,1,0.72
+40,Kırşehir,Anatolie centrale,247179,2,2.1
+40,Kırşehir,Anatolie centrale,247179,3,5.01
+40,Kırşehir,Anatolie centrale,247179,4,11.76
+40,Kırşehir,Anatolie centrale,247179,5,15.36
+40,Kırşehir,Anatolie centrale,247179,6,20.11
+40,Kırşehir,Anatolie centrale,247179,7,23.72
+40,Kırşehir,Anatolie centrale,247179,8,24.67
+40,Kırşehir,Anatolie centrale,247179,9,19.78
+40,Kırşehir,Anatolie centrale,247179,10,13.89
+40,Kırşehir,Anatolie centrale,247179,11,7.35
+40,Kırşehir,Anatolie centrale,247179,12,3.58
+50,Nevşehir,Anatolie centrale,315994,1,0.75
+50,Nevşehir,Anatolie centrale,315994,2,1.15
+50,Nevşehir,Anatolie centrale,315994,3,4.32
+50,Nevşehir,Anatolie centrale,315994,4,11.51
+50,Nevşehir,Anatolie centrale,315994,5,14.75
+50,Nevşehir,Anatolie centrale,315994,6,19.21
+50,Nevşehir,Anatolie centrale,315994,7,22.46
+50,Nevşehir,Anatolie centrale,315994,8,23.5
+50,Nevşehir,Anatolie centrale,315994,9,19.02
+50,Nevşehir,Anatolie centrale,315994,10,13.11
+50,Nevşehir,Anatolie centrale,315994,11,6.88
+50,Nevşehir,Anatolie centrale,315994,12,3.57
+51,Niğde,Anatolie centrale,377080,1,1.5
+51,Niğde,Anatolie centrale,377080,2,2.11
+51,Niğde,Anatolie centrale,377080,3,4.89
+51,Niğde,Anatolie centrale,377080,4,11.93
+51,Niğde,Anatolie centrale,377080,5,15.31
+51,Niğde,Anatolie centrale,377080,6,20.08
+51,Niğde,Anatolie centrale,377080,7,23.74
+51,Niğde,Anatolie centrale,377080,8,24.73
+51,Niğde,Anatolie centrale,377080,9,19.96
+51,Niğde,Anatolie centrale,377080,10,14.27
+51,Niğde,Anatolie centrale,377080,11,8.09
+51,Niğde,Anatolie centrale,377080,12,4.74
+58,Sivas,Anatolie centrale,650401,1,-1.71
+58,Sivas,Anatolie centrale,650401,2,-1.91
+58,Sivas,Anatolie centrale,650401,3,2.57
+58,Sivas,Anatolie centrale,650401,4,9.85
+58,Sivas,Anatolie centrale,650401,5,12.89
+58,Sivas,Anatolie centrale,650401,6,17.73
+58,Sivas,Anatolie centrale,650401,7,20.4
+58,Sivas,Anatolie centrale,650401,8,21.6
+58,Sivas,Anatolie centrale,650401,9,17.77
+58,Sivas,Anatolie centrale,650401,10,11.7
+58,Sivas,Anatolie centrale,650401,11,5.42
+58,Sivas,Anatolie centrale,650401,12,0.75
+66,Yozgat,Anatolie centrale,420699,1,-1.08
+66,Yozgat,Anatolie centrale,420699,2,-0.53
+66,Yozgat,Anatolie centrale,420699,3,2.33
+66,Yozgat,Anatolie centrale,420699,4,9.17
+66,Yozgat,Anatolie centrale,420699,5,12.58
+66,Yozgat,Anatolie centrale,420699,6,16.83
+66,Yozgat,Anatolie centrale,420699,7,19.63
+66,Yozgat,Anatolie centrale,420699,8,20.9
+66,Yozgat,Anatolie centrale,420699,9,16.68
+66,Yozgat,Anatolie centrale,420699,10,11.58
+66,Yozgat,Anatolie centrale,420699,11,5.51
+66,Yozgat,Anatolie centrale,420699,12,1.97
+18,Çankırı,Anatolie centrale,205501,1,1.61
+18,Çankırı,Anatolie centrale,205501,2,3.61
+18,Çankırı,Anatolie centrale,205501,3,6.11
+18,Çankırı,Anatolie centrale,205501,4,12.73
+18,Çankırı,Anatolie centrale,205501,5,16.72
+18,Çankırı,Anatolie centrale,205501,6,21.09
+18,Çankırı,Anatolie centrale,205501,7,24.7
+18,Çankırı,Anatolie centrale,205501,8,25.69
+18,Çankırı,Anatolie centrale,205501,9,20.33
+18,Çankırı,Anatolie centrale,205501,10,14.29
+18,Çankırı,Anatolie centrale,205501,11,7.81
+18,Çankırı,Anatolie centrale,205501,12,4.01
+2,Adıyaman,Anatolie du Sud-Est,604978,1,3.65
+2,Adıyaman,Anatolie du Sud-Est,604978,2,4.85
+2,Adıyaman,Anatolie du Sud-Est,604978,3,8.17
+2,Adıyaman,Anatolie du Sud-Est,604978,4,14.52
+2,Adıyaman,Anatolie du Sud-Est,604978,5,19.15
+2,Adıyaman,Anatolie du Sud-Est,604978,6,26.37
+2,Adıyaman,Anatolie du Sud-Est,604978,7,30.81
+2,Adıyaman,Anatolie du Sud-Est,604978,8,30.65
+2,Adıyaman,Anatolie du Sud-Est,604978,9,25.82
+2,Adıyaman,Anatolie du Sud-Est,604978,10,18.91
+2,Adıyaman,Anatolie du Sud-Est,604978,11,10.98
+2,Adıyaman,Anatolie du Sud-Est,604978,12,6.04
+72,Batman,Anatolie du Sud-Est,647205,1,3.85
+72,Batman,Anatolie du Sud-Est,647205,2,5.33
+72,Batman,Anatolie du Sud-Est,647205,3,9.15
+72,Batman,Anatolie du Sud-Est,647205,4,15.77
+72,Batman,Anatolie du Sud-Est,647205,5,20.07
+72,Batman,Anatolie du Sud-Est,647205,6,27.79
+72,Batman,Anatolie du Sud-Est,647205,7,31.94
+72,Batman,Anatolie du Sud-Est,647205,8,31.86
+72,Batman,Anatolie du Sud-Est,647205,9,26.84
+72,Batman,Anatolie du Sud-Est,647205,10,19.14
+72,Batman,Anatolie du Sud-Est,647205,11,11.18
+72,Batman,Anatolie du Sud-Est,647205,12,5.46
+21,Diyarbakır,Anatolie du Sud-Est,1818133,1,3.16
+21,Diyarbakır,Anatolie du Sud-Est,1818133,2,4.83
+21,Diyarbakır,Anatolie du Sud-Est,1818133,3,8.45
+21,Diyarbakır,Anatolie du Sud-Est,1818133,4,15.01
+21,Diyarbakır,Anatolie du Sud-Est,1818133,5,19.45
+21,Diyarbakır,Anatolie du Sud-Est,1818133,6,27.16
+21,Diyarbakır,Anatolie du Sud-Est,1818133,7,31.63
+21,Diyarbakır,Anatolie du Sud-Est,1818133,8,31.5
+21,Diyarbakır,Anatolie du Sud-Est,1818133,9,26.54
+21,Diyarbakır,Anatolie du Sud-Est,1818133,10,18.64
+21,Diyarbakır,Anatolie du Sud-Est,1818133,11,10.67
+21,Diyarbakır,Anatolie du Sud-Est,1818133,12,5.14
+27,Gaziantep,Anatolie du Sud-Est,2164134,1,4.03
+27,Gaziantep,Anatolie du Sud-Est,2164134,2,5.45
+27,Gaziantep,Anatolie du Sud-Est,2164134,3,8.52
+27,Gaziantep,Anatolie du Sud-Est,2164134,4,15.34
+27,Gaziantep,Anatolie du Sud-Est,2164134,5,20.03
+27,Gaziantep,Anatolie du Sud-Est,2164134,6,25.77
+27,Gaziantep,Anatolie du Sud-Est,2164134,7,29.65
+27,Gaziantep,Anatolie du Sud-Est,2164134,8,29.46
+27,Gaziantep,Anatolie du Sud-Est,2164134,9,25.46
+27,Gaziantep,Anatolie du Sud-Est,2164134,10,19.48
+27,Gaziantep,Anatolie du Sud-Est,2164134,11,11.36
+27,Gaziantep,Anatolie du Sud-Est,2164134,12,6.46
+79,Kilis,Anatolie du Sud-Est,155179,1,6.1
+79,Kilis,Anatolie du Sud-Est,155179,2,7.1
+79,Kilis,Anatolie du Sud-Est,155179,3,9.99
+79,Kilis,Anatolie du Sud-Est,155179,4,16.11
+79,Kilis,Anatolie du Sud-Est,155179,5,20.99
+79,Kilis,Anatolie du Sud-Est,155179,6,26.09
+79,Kilis,Anatolie du Sud-Est,155179,7,29.91
+79,Kilis,Anatolie du Sud-Est,155179,8,29.3
+79,Kilis,Anatolie du Sud-Est,155179,9,25.72
+79,Kilis,Anatolie du Sud-Est,155179,10,20.41
+79,Kilis,Anatolie du Sud-Est,155179,11,13.06
+79,Kilis,Anatolie du Sud-Est,155179,12,8.17
+47,Mardin,Anatolie du Sud-Est,888874,1,3.43
+47,Mardin,Anatolie du Sud-Est,888874,2,4.78
+47,Mardin,Anatolie du Sud-Est,888874,3,8.05
+47,Mardin,Anatolie du Sud-Est,888874,4,14.83
+47,Mardin,Anatolie du Sud-Est,888874,5,19.24
+47,Mardin,Anatolie du Sud-Est,888874,6,26.54
+47,Mardin,Anatolie du Sud-Est,888874,7,30.48
+47,Mardin,Anatolie du Sud-Est,888874,8,30.16
+47,Mardin,Anatolie du Sud-Est,888874,9,25.51
+47,Mardin,Anatolie du Sud-Est,888874,10,18.41
+47,Mardin,Anatolie du Sud-Est,888874,11,10.53
+47,Mardin,Anatolie du Sud-Est,888874,12,5.61
+56,Siirt,Anatolie du Sud-Est,347412,1,1.6
+56,Siirt,Anatolie du Sud-Est,347412,2,2.82
+56,Siirt,Anatolie du Sud-Est,347412,3,6.71
+56,Siirt,Anatolie du Sud-Est,347412,4,13.27
+56,Siirt,Anatolie du Sud-Est,347412,5,17.67
+56,Siirt,Anatolie du Sud-Est,347412,6,25.11
+56,Siirt,Anatolie du Sud-Est,347412,7,29.48
+56,Siirt,Anatolie du Sud-Est,347412,8,29.18
+56,Siirt,Anatolie du Sud-Est,347412,9,24.17
+56,Siirt,Anatolie du Sud-Est,347412,10,16.32
+56,Siirt,Anatolie du Sud-Est,347412,11,9.01
+56,Siirt,Anatolie du Sud-Est,347412,12,3.6
+63,Şanlıurfa,Anatolie du Sud-Est,2213964,1,5.78
+63,Şanlıurfa,Anatolie du Sud-Est,2213964,2,7.08
+63,Şanlıurfa,Anatolie du Sud-Est,2213964,3,10.49
+63,Şanlıurfa,Anatolie du Sud-Est,2213964,4,17.48
+63,Şanlıurfa,Anatolie du Sud-Est,2213964,5,22.41
+63,Şanlıurfa,Anatolie du Sud-Est,2213964,6,29.06
+63,Şanlıurfa,Anatolie du Sud-Est,2213964,7,32.84
+63,Şanlıurfa,Anatolie du Sud-Est,2213964,8,32.46
+63,Şanlıurfa,Anatolie du Sud-Est,2213964,9,28.01
+63,Şanlıurfa,Anatolie du Sud-Est,2213964,10,21.28
+63,Şanlıurfa,Anatolie du Sud-Est,2213964,11,12.93
+63,Şanlıurfa,Anatolie du Sud-Est,2213964,12,7.93
+73,Şırnak,Anatolie du Sud-Est,570745,1,1.5
+73,Şırnak,Anatolie du Sud-Est,570745,2,2.17
+73,Şırnak,Anatolie du Sud-Est,570745,3,5.91
+73,Şırnak,Anatolie du Sud-Est,570745,4,12.77
+73,Şırnak,Anatolie du Sud-Est,570745,5,16.92
+73,Şırnak,Anatolie du Sud-Est,570745,6,24.36
+73,Şırnak,Anatolie du Sud-Est,570745,7,28.78
+73,Şırnak,Anatolie du Sud-Est,570745,8,28.48
+73,Şırnak,Anatolie du Sud-Est,570745,9,23.91
+73,Şırnak,Anatolie du Sud-Est,570745,10,16.43
+73,Şırnak,Anatolie du Sud-Est,570745,11,8.86
+73,Şırnak,Anatolie du Sud-Est,570745,12,4.32
+75,Ardahan,Anatolie orientale,92819,1,-5.43
+75,Ardahan,Anatolie orientale,92819,2,-5.2
+75,Ardahan,Anatolie orientale,92819,3,-1.01
+75,Ardahan,Anatolie orientale,92819,4,5.83
+75,Ardahan,Anatolie orientale,92819,5,8.91
+75,Ardahan,Anatolie orientale,92819,6,14.16
+75,Ardahan,Anatolie orientale,92819,7,16.34
+75,Ardahan,Anatolie orientale,92819,8,17.27
+75,Ardahan,Anatolie orientale,92819,9,13.27
+75,Ardahan,Anatolie orientale,92819,10,6.79
+75,Ardahan,Anatolie orientale,92819,11,1.51
+75,Ardahan,Anatolie orientale,92819,12,-3.64
+4,Ağrı,Anatolie orientale,511238,1,-5.6
+4,Ağrı,Anatolie orientale,511238,2,-3.67
+4,Ağrı,Anatolie orientale,511238,3,1.41
+4,Ağrı,Anatolie orientale,511238,4,8.09
+4,Ağrı,Anatolie orientale,511238,5,12.02
+4,Ağrı,Anatolie orientale,511238,6,18.25
+4,Ağrı,Anatolie orientale,511238,7,21.8
+4,Ağrı,Anatolie orientale,511238,8,22.85
+4,Ağrı,Anatolie orientale,511238,9,17.85
+4,Ağrı,Anatolie orientale,511238,10,9.94
+4,Ağrı,Anatolie orientale,511238,11,3.61
+4,Ağrı,Anatolie orientale,511238,12,-2.25
+12,Bingöl,Anatolie orientale,285655,1,-0.32
+12,Bingöl,Anatolie orientale,285655,2,-0.08
+12,Bingöl,Anatolie orientale,285655,3,4.47
+12,Bingöl,Anatolie orientale,285655,4,11.57
+12,Bingöl,Anatolie orientale,285655,5,15.44
+12,Bingöl,Anatolie orientale,285655,6,22.32
+12,Bingöl,Anatolie orientale,285655,7,26.58
+12,Bingöl,Anatolie orientale,285655,8,27.06
+12,Bingöl,Anatolie orientale,285655,9,22.22
+12,Bingöl,Anatolie orientale,285655,10,14.62
+12,Bingöl,Anatolie orientale,285655,11,7.38
+12,Bingöl,Anatolie orientale,285655,12,2.14
+13,Bitlis,Anatolie orientale,359747,1,-2.53
+13,Bitlis,Anatolie orientale,359747,2,-2.13
+13,Bitlis,Anatolie orientale,359747,3,1.79
+13,Bitlis,Anatolie orientale,359747,4,8.62
+13,Bitlis,Anatolie orientale,359747,5,13.32
+13,Bitlis,Anatolie orientale,359747,6,20.36
+13,Bitlis,Anatolie orientale,359747,7,24.48
+13,Bitlis,Anatolie orientale,359747,8,24.75
+13,Bitlis,Anatolie orientale,359747,9,20.03
+13,Bitlis,Anatolie orientale,359747,10,12.47
+13,Bitlis,Anatolie orientale,359747,11,5.59
+13,Bitlis,Anatolie orientale,359747,12,0.23
+23,Elazığ,Anatolie orientale,604411,1,0.35
+23,Elazığ,Anatolie orientale,604411,2,2.19
+23,Elazığ,Anatolie orientale,604411,3,6.34
+23,Elazığ,Anatolie orientale,604411,4,13.51
+23,Elazığ,Anatolie orientale,604411,5,17.26
+23,Elazığ,Anatolie orientale,604411,6,24.02
+23,Elazığ,Anatolie orientale,604411,7,27.81
+23,Elazığ,Anatolie orientale,604411,8,28.07
+23,Elazığ,Anatolie orientale,604411,9,23.29
+23,Elazığ,Anatolie orientale,604411,10,15.69
+23,Elazığ,Anatolie orientale,604411,11,8.01
+23,Elazığ,Anatolie orientale,604411,12,2.59
+24,Erzincan,Anatolie orientale,243399,1,0.31
+24,Erzincan,Anatolie orientale,243399,2,1.32
+24,Erzincan,Anatolie orientale,243399,3,4.73
+24,Erzincan,Anatolie orientale,243399,4,11.78
+24,Erzincan,Anatolie orientale,243399,5,15.27
+24,Erzincan,Anatolie orientale,243399,6,21.05
+24,Erzincan,Anatolie orientale,243399,7,24.24
+24,Erzincan,Anatolie orientale,243399,8,25.39
+24,Erzincan,Anatolie orientale,243399,9,21.15
+24,Erzincan,Anatolie orientale,243399,10,14.29
+24,Erzincan,Anatolie orientale,243399,11,7.4
+24,Erzincan,Anatolie orientale,243399,12,2.61
+25,Erzurum,Anatolie orientale,749993,1,-4.83
+25,Erzurum,Anatolie orientale,749993,2,-4.24
+25,Erzurum,Anatolie orientale,749993,3,-0.29
+25,Erzurum,Anatolie orientale,749993,4,6.72
+25,Erzurum,Anatolie orientale,749993,5,10.19
+25,Erzurum,Anatolie orientale,749993,6,16.12
+25,Erzurum,Anatolie orientale,749993,7,19.0
+25,Erzurum,Anatolie orientale,749993,8,20.6
+25,Erzurum,Anatolie orientale,749993,9,16.02
+25,Erzurum,Anatolie orientale,749993,10,8.87
+25,Erzurum,Anatolie orientale,749993,11,2.58
+25,Erzurum,Anatolie orientale,749993,12,-2.55
+30,Hakkâri,Anatolie orientale,287625,1,-3.76
+30,Hakkâri,Anatolie orientale,287625,2,-3.27
+30,Hakkâri,Anatolie orientale,287625,3,0.74
+30,Hakkâri,Anatolie orientale,287625,4,6.36
+30,Hakkâri,Anatolie orientale,287625,5,11.61
+30,Hakkâri,Anatolie orientale,287625,6,18.22
+30,Hakkâri,Anatolie orientale,287625,7,22.08
+30,Hakkâri,Anatolie orientale,287625,8,21.95
+30,Hakkâri,Anatolie orientale,287625,9,17.72
+30,Hakkâri,Anatolie orientale,287625,10,10.69
+30,Hakkâri,Anatolie orientale,287625,11,3.96
+30,Hakkâri,Anatolie orientale,287625,12,-1.96
+76,Iğdır,Anatolie orientale,209738,1,-0.39
+76,Iğdır,Anatolie orientale,209738,2,2.56
+76,Iğdır,Anatolie orientale,209738,3,7.02
+76,Iğdır,Anatolie orientale,209738,4,13.9
+76,Iğdır,Anatolie orientale,209738,5,17.39
+76,Iğdır,Anatolie orientale,209738,6,23.93
+76,Iğdır,Anatolie orientale,209738,7,26.36
+76,Iğdır,Anatolie orientale,209738,8,27.12
+76,Iğdır,Anatolie orientale,209738,9,22.52
+76,Iğdır,Anatolie orientale,209738,10,14.84
+76,Iğdır,Anatolie orientale,209738,11,8.27
+76,Iğdır,Anatolie orientale,209738,12,2.07
+36,Kars,Anatolie orientale,278335,1,-5.28
+36,Kars,Anatolie orientale,278335,2,-4.13
+36,Kars,Anatolie orientale,278335,3,0.23
+36,Kars,Anatolie orientale,278335,4,7.1
+36,Kars,Anatolie orientale,278335,5,10.19
+36,Kars,Anatolie orientale,278335,6,15.61
+36,Kars,Anatolie orientale,278335,7,17.94
+36,Kars,Anatolie orientale,278335,8,19.02
+36,Kars,Anatolie orientale,278335,9,14.97
+36,Kars,Anatolie orientale,278335,10,8.05
+36,Kars,Anatolie orientale,278335,11,2.32
+36,Kars,Anatolie orientale,278335,12,-2.32
+44,Malatya,Anatolie orientale,742725,1,0.82
+44,Malatya,Anatolie orientale,742725,2,2.45
+44,Malatya,Anatolie orientale,742725,3,6.83
+44,Malatya,Anatolie orientale,742725,4,14.28
+44,Malatya,Anatolie orientale,742725,5,18.26
+44,Malatya,Anatolie orientale,742725,6,24.78
+44,Malatya,Anatolie orientale,742725,7,28.33
+44,Malatya,Anatolie orientale,742725,8,28.73
+44,Malatya,Anatolie orientale,742725,9,24.18
+44,Malatya,Anatolie orientale,742725,10,16.71
+44,Malatya,Anatolie orientale,742725,11,8.9
+44,Malatya,Anatolie orientale,742725,12,3.52
+49,Muş,Anatolie orientale,399879,1,-2.25
+49,Muş,Anatolie orientale,399879,2,-1.56
+49,Muş,Anatolie orientale,399879,3,2.98
+49,Muş,Anatolie orientale,399879,4,10.06
+49,Muş,Anatolie orientale,399879,5,14.09
+49,Muş,Anatolie orientale,399879,6,21.05
+49,Muş,Anatolie orientale,399879,7,25.04
+49,Muş,Anatolie orientale,399879,8,25.5
+49,Muş,Anatolie orientale,399879,9,20.59
+49,Muş,Anatolie orientale,399879,10,13.09
+49,Muş,Anatolie orientale,399879,11,5.86
+49,Muş,Anatolie orientale,399879,12,0.14
+62,Tunceli,Anatolie orientale,89317,1,0.98
+62,Tunceli,Anatolie orientale,89317,2,1.59
+62,Tunceli,Anatolie orientale,89317,3,6.02
+62,Tunceli,Anatolie orientale,89317,4,12.71
+62,Tunceli,Anatolie orientale,89317,5,16.8
+62,Tunceli,Anatolie orientale,89317,6,23.66
+62,Tunceli,Anatolie orientale,89317,7,27.88
+62,Tunceli,Anatolie orientale,89317,8,28.3
+62,Tunceli,Anatolie orientale,89317,9,23.48
+62,Tunceli,Anatolie orientale,89317,10,15.85
+62,Tunceli,Anatolie orientale,89317,11,8.72
+62,Tunceli,Anatolie orientale,89317,12,3.5
+65,Van,Anatolie orientale,1127612,1,-3.58
+65,Van,Anatolie orientale,1127612,2,-2.84
+65,Van,Anatolie orientale,1127612,3,1.78
+65,Van,Anatolie orientale,1127612,4,8.81
+65,Van,Anatolie orientale,1127612,5,13.09
+65,Van,Anatolie orientale,1127612,6,20.05
+65,Van,Anatolie orientale,1127612,7,23.57
+65,Van,Anatolie orientale,1127612,8,23.57
+65,Van,Anatolie orientale,1127612,9,18.89
+65,Van,Anatolie orientale,1127612,10,11.51
+65,Van,Anatolie orientale,1127612,11,5.02
+65,Van,Anatolie orientale,1127612,12,0.09
+10,Balıkesir,Marmara,1273519,1,6.28
+10,Balıkesir,Marmara,1273519,2,7.1
+10,Balıkesir,Marmara,1273519,3,8.42
+10,Balıkesir,Marmara,1273519,4,13.47
+10,Balıkesir,Marmara,1273519,5,17.9
+10,Balıkesir,Marmara,1273519,6,22.64
+10,Balıkesir,Marmara,1273519,7,25.84
+10,Balıkesir,Marmara,1273519,8,26.11
+10,Balıkesir,Marmara,1273519,9,22.17
+10,Balıkesir,Marmara,1273519,10,17.11
+10,Balıkesir,Marmara,1273519,11,12.32
+10,Balıkesir,Marmara,1273519,12,9.31
+11,Bilecik,Marmara,228058,1,2.95
+11,Bilecik,Marmara,228058,2,4.46
+11,Bilecik,Marmara,228058,3,5.98
+11,Bilecik,Marmara,228058,4,11.4
+11,Bilecik,Marmara,228058,5,15.32
+11,Bilecik,Marmara,228058,6,19.62
+11,Bilecik,Marmara,228058,7,22.69
+11,Bilecik,Marmara,228058,8,23.45
+11,Bilecik,Marmara,228058,9,19.27
+11,Bilecik,Marmara,228058,10,14.13
+11,Bilecik,Marmara,228058,11,9.08
+11,Bilecik,Marmara,228058,12,6.29
+16,Bursa,Marmara,3214571,1,5.66
+16,Bursa,Marmara,3214571,2,6.91
+16,Bursa,Marmara,3214571,3,7.86
+16,Bursa,Marmara,3214571,4,13.18
+16,Bursa,Marmara,3214571,5,17.17
+16,Bursa,Marmara,3214571,6,21.86
+16,Bursa,Marmara,3214571,7,25.03
+16,Bursa,Marmara,3214571,8,25.37
+16,Bursa,Marmara,3214571,9,21.36
+16,Bursa,Marmara,3214571,10,16.31
+16,Bursa,Marmara,3214571,11,11.63
+16,Bursa,Marmara,3214571,12,8.93
+22,Edirne,Marmara,419913,1,4.85
+22,Edirne,Marmara,419913,2,6.63
+22,Edirne,Marmara,419913,3,8.18
+22,Edirne,Marmara,419913,4,12.8
+22,Edirne,Marmara,419913,5,17.73
+22,Edirne,Marmara,419913,6,23.36
+22,Edirne,Marmara,419913,7,27.24
+22,Edirne,Marmara,419913,8,27.04
+22,Edirne,Marmara,419913,9,22.03
+22,Edirne,Marmara,419913,10,16.14
+22,Edirne,Marmara,419913,11,10.66
+22,Edirne,Marmara,419913,12,7.56
+41,Kocaeli,Marmara,2102907,1,6.79
+41,Kocaeli,Marmara,2102907,2,7.68
+41,Kocaeli,Marmara,2102907,3,8.42
+41,Kocaeli,Marmara,2102907,4,12.9
+41,Kocaeli,Marmara,2102907,5,16.79
+41,Kocaeli,Marmara,2102907,6,21.75
+41,Kocaeli,Marmara,2102907,7,24.57
+41,Kocaeli,Marmara,2102907,8,25.22
+41,Kocaeli,Marmara,2102907,9,21.52
+41,Kocaeli,Marmara,2102907,10,16.71
+41,Kocaeli,Marmara,2102907,11,12.13
+41,Kocaeli,Marmara,2102907,12,9.68
+39,Kırklareli,Marmara,377156,1,4.59
+39,Kırklareli,Marmara,377156,2,5.99
+39,Kırklareli,Marmara,377156,3,7.19
+39,Kırklareli,Marmara,377156,4,11.8
+39,Kırklareli,Marmara,377156,5,16.53
+39,Kırklareli,Marmara,377156,6,21.77
+39,Kırklareli,Marmara,377156,7,25.19
+39,Kırklareli,Marmara,377156,8,25.03
+39,Kırklareli,Marmara,377156,9,20.55
+39,Kırklareli,Marmara,377156,10,15.36
+39,Kırklareli,Marmara,377156,11,10.38
+39,Kırklareli,Marmara,377156,12,7.37
+54,Sakarya,Marmara,1098115,1,6.53
+54,Sakarya,Marmara,1098115,2,7.64
+54,Sakarya,Marmara,1098115,3,8.51
+54,Sakarya,Marmara,1098115,4,13.16
+54,Sakarya,Marmara,1098115,5,16.96
+54,Sakarya,Marmara,1098115,6,21.59
+54,Sakarya,Marmara,1098115,7,24.03
+54,Sakarya,Marmara,1098115,8,24.8
+54,Sakarya,Marmara,1098115,9,21.3
+54,Sakarya,Marmara,1098115,10,16.64
+54,Sakarya,Marmara,1098115,11,12.07
+54,Sakarya,Marmara,1098115,12,9.41
+59,Tekirdağ,Marmara,1167059,1,6.47
+59,Tekirdağ,Marmara,1167059,2,7.51
+59,Tekirdağ,Marmara,1167059,3,8.32
+59,Tekirdağ,Marmara,1167059,4,12.75
+59,Tekirdağ,Marmara,1167059,5,17.1
+59,Tekirdağ,Marmara,1167059,6,22.66
+59,Tekirdağ,Marmara,1167059,7,26.24
+59,Tekirdağ,Marmara,1167059,8,26.24
+59,Tekirdağ,Marmara,1167059,9,22.01
+59,Tekirdağ,Marmara,1167059,10,17.13
+59,Tekirdağ,Marmara,1167059,11,12.36
+59,Tekirdağ,Marmara,1167059,12,9.26
+77,Yalova,Marmara,304780,1,7.33
+77,Yalova,Marmara,304780,2,8.04
+77,Yalova,Marmara,304780,3,8.64
+77,Yalova,Marmara,304780,4,13.19
+77,Yalova,Marmara,304780,5,17.06
+77,Yalova,Marmara,304780,6,22.17
+77,Yalova,Marmara,304780,7,25.29
+77,Yalova,Marmara,304780,8,25.71
+77,Yalova,Marmara,304780,9,22.11
+77,Yalova,Marmara,304780,10,17.38
+77,Yalova,Marmara,304780,11,13.02
+77,Yalova,Marmara,304780,12,10.23
+17,Çanakkale,Marmara,570499,1,7.69
+17,Çanakkale,Marmara,570499,2,8.54
+17,Çanakkale,Marmara,570499,3,9.47
+17,Çanakkale,Marmara,570499,4,14.02
+17,Çanakkale,Marmara,570499,5,18.65
+17,Çanakkale,Marmara,570499,6,24.04
+17,Çanakkale,Marmara,570499,7,27.54
+17,Çanakkale,Marmara,570499,8,27.39
+17,Çanakkale,Marmara,570499,9,22.98
+17,Çanakkale,Marmara,570499,10,17.92
+17,Çanakkale,Marmara,570499,11,13.33
+17,Çanakkale,Marmara,570499,12,10.5
+34,İstanbul,Marmara,15655924,1,7.11
+34,İstanbul,Marmara,15655924,2,7.43
+34,İstanbul,Marmara,15655924,3,8.01
+34,İstanbul,Marmara,15655924,4,12.35
+34,İstanbul,Marmara,15655924,5,16.53
+34,İstanbul,Marmara,15655924,6,21.74
+34,İstanbul,Marmara,15655924,7,24.95
+34,İstanbul,Marmara,15655924,8,25.19
+34,İstanbul,Marmara,15655924,9,21.55
+34,İstanbul,Marmara,15655924,10,16.94
+34,İstanbul,Marmara,15655924,11,12.78
+34,İstanbul,Marmara,15655924,12,9.86
+5,Amasya,Mer Noire,339529,1,3.67
+5,Amasya,Mer Noire,339529,2,5.36
+5,Amasya,Mer Noire,339529,3,7.88
+5,Amasya,Mer Noire,339529,4,13.96
+5,Amasya,Mer Noire,339529,5,17.28
+5,Amasya,Mer Noire,339529,6,21.99
+5,Amasya,Mer Noire,339529,7,24.63
+5,Amasya,Mer Noire,339529,8,25.41
+5,Amasya,Mer Noire,339529,9,21.35
+5,Amasya,Mer Noire,339529,10,15.88
+5,Amasya,Mer Noire,339529,11,9.78
+5,Amasya,Mer Noire,339529,12,6.14
+8,Artvin,Mer Noire,172356,1,3.4
+8,Artvin,Mer Noire,172356,2,3.89
+8,Artvin,Mer Noire,172356,3,7.34
+8,Artvin,Mer Noire,172356,4,13.64
+8,Artvin,Mer Noire,172356,5,16.26
+8,Artvin,Mer Noire,172356,6,20.86
+8,Artvin,Mer Noire,172356,7,22.51
+8,Artvin,Mer Noire,172356,8,23.65
+8,Artvin,Mer Noire,172356,9,20.39
+8,Artvin,Mer Noire,172356,10,15.33
+8,Artvin,Mer Noire,172356,11,9.68
+8,Artvin,Mer Noire,172356,12,5.06
+74,Bartın,Mer Noire,207238,1,5.7
+74,Bartın,Mer Noire,207238,2,7.03
+74,Bartın,Mer Noire,207238,3,8.05
+74,Bartın,Mer Noire,207238,4,12.85
+74,Bartın,Mer Noire,207238,5,16.49
+74,Bartın,Mer Noire,207238,6,21.14
+74,Bartın,Mer Noire,207238,7,23.63
+74,Bartın,Mer Noire,207238,8,24.27
+74,Bartın,Mer Noire,207238,9,20.42
+74,Bartın,Mer Noire,207238,10,15.7
+74,Bartın,Mer Noire,207238,11,10.99
+74,Bartın,Mer Noire,207238,12,8.59
+69,Bayburt,Mer Noire,86047,1,-5.09
+69,Bayburt,Mer Noire,86047,2,-4.14
+69,Bayburt,Mer Noire,86047,3,0.77
+69,Bayburt,Mer Noire,86047,4,8.06
+69,Bayburt,Mer Noire,86047,5,11.27
+69,Bayburt,Mer Noire,86047,6,17.11
+69,Bayburt,Mer Noire,86047,7,19.46
+69,Bayburt,Mer Noire,86047,8,20.7
+69,Bayburt,Mer Noire,86047,9,16.31
+69,Bayburt,Mer Noire,86047,10,9.52
+69,Bayburt,Mer Noire,86047,11,3.1
+69,Bayburt,Mer Noire,86047,12,-2.21
+14,Bolu,Mer Noire,324789,1,2.89
+14,Bolu,Mer Noire,324789,2,3.82
+14,Bolu,Mer Noire,324789,3,5.25
+14,Bolu,Mer Noire,324789,4,11.01
+14,Bolu,Mer Noire,324789,5,14.47
+14,Bolu,Mer Noire,324789,6,18.56
+14,Bolu,Mer Noire,324789,7,21.08
+14,Bolu,Mer Noire,324789,8,22.3
+14,Bolu,Mer Noire,324789,9,18.49
+14,Bolu,Mer Noire,324789,10,13.78
+14,Bolu,Mer Noire,324789,11,8.71
+14,Bolu,Mer Noire,324789,12,6.1
+81,Düzce,Mer Noire,409865,1,5.45
+81,Düzce,Mer Noire,409865,2,6.91
+81,Düzce,Mer Noire,409865,3,8.01
+81,Düzce,Mer Noire,409865,4,12.8
+81,Düzce,Mer Noire,409865,5,16.46
+81,Düzce,Mer Noire,409865,6,20.85
+81,Düzce,Mer Noire,409865,7,23.13
+81,Düzce,Mer Noire,409865,8,23.99
+81,Düzce,Mer Noire,409865,9,20.26
+81,Düzce,Mer Noire,409865,10,15.7
+81,Düzce,Mer Noire,409865,11,10.85
+81,Düzce,Mer Noire,409865,12,8.79
+28,Giresun,Mer Noire,461712,1,7.51
+28,Giresun,Mer Noire,461712,2,7.65
+28,Giresun,Mer Noire,461712,3,8.34
+28,Giresun,Mer Noire,461712,4,13.1
+28,Giresun,Mer Noire,461712,5,15.46
+28,Giresun,Mer Noire,461712,6,20.48
+28,Giresun,Mer Noire,461712,7,22.78
+28,Giresun,Mer Noire,461712,8,23.49
+28,Giresun,Mer Noire,461712,9,20.71
+28,Giresun,Mer Noire,461712,10,16.39
+28,Giresun,Mer Noire,461712,11,12.72
+28,Giresun,Mer Noire,461712,12,10.28
+29,Gümüşhane,Mer Noire,148539,1,-3.21
+29,Gümüşhane,Mer Noire,148539,2,-2.33
+29,Gümüşhane,Mer Noire,148539,3,1.94
+29,Gümüşhane,Mer Noire,148539,4,9.56
+29,Gümüşhane,Mer Noire,148539,5,12.91
+29,Gümüşhane,Mer Noire,148539,6,18.35
+29,Gümüşhane,Mer Noire,148539,7,20.55
+29,Gümüşhane,Mer Noire,148539,8,21.78
+29,Gümüşhane,Mer Noire,148539,9,17.86
+29,Gümüşhane,Mer Noire,148539,10,11.65
+29,Gümüşhane,Mer Noire,148539,11,5.4
+29,Gümüşhane,Mer Noire,148539,12,0.33
+78,Karabük,Mer Noire,255242,1,3.98
+78,Karabük,Mer Noire,255242,2,5.34
+78,Karabük,Mer Noire,255242,3,7.38
+78,Karabük,Mer Noire,255242,4,12.84
+78,Karabük,Mer Noire,255242,5,16.47
+78,Karabük,Mer Noire,255242,6,20.79
+78,Karabük,Mer Noire,255242,7,23.29
+78,Karabük,Mer Noire,255242,8,24.52
+78,Karabük,Mer Noire,255242,9,20.38
+78,Karabük,Mer Noire,255242,10,15.38
+78,Karabük,Mer Noire,255242,11,9.74
+78,Karabük,Mer Noire,255242,12,6.6
+37,Kastamonu,Mer Noire,388990,1,0.96
+37,Kastamonu,Mer Noire,388990,2,2.44
+37,Kastamonu,Mer Noire,388990,3,4.38
+37,Kastamonu,Mer Noire,388990,4,10.3
+37,Kastamonu,Mer Noire,388990,5,14.04
+37,Kastamonu,Mer Noire,388990,6,18.37
+37,Kastamonu,Mer Noire,388990,7,21.41
+37,Kastamonu,Mer Noire,388990,8,22.56
+37,Kastamonu,Mer Noire,388990,9,17.77
+37,Kastamonu,Mer Noire,388990,10,12.37
+37,Kastamonu,Mer Noire,388990,11,6.7
+37,Kastamonu,Mer Noire,388990,12,3.47
+52,Ordu,Mer Noire,775800,1,7.73
+52,Ordu,Mer Noire,775800,2,8.07
+52,Ordu,Mer Noire,775800,3,8.62
+52,Ordu,Mer Noire,775800,4,13.14
+52,Ordu,Mer Noire,775800,5,15.68
+52,Ordu,Mer Noire,775800,6,21.11
+52,Ordu,Mer Noire,775800,7,23.78
+52,Ordu,Mer Noire,775800,8,24.46
+52,Ordu,Mer Noire,775800,9,21.53
+52,Ordu,Mer Noire,775800,10,17.02
+52,Ordu,Mer Noire,775800,11,13.05
+52,Ordu,Mer Noire,775800,12,10.44
+53,Rize,Mer Noire,350506,1,6.87
+53,Rize,Mer Noire,350506,2,6.96
+53,Rize,Mer Noire,350506,3,7.86
+53,Rize,Mer Noire,350506,4,12.03
+53,Rize,Mer Noire,350506,5,14.81
+53,Rize,Mer Noire,350506,6,20.3
+53,Rize,Mer Noire,350506,7,22.77
+53,Rize,Mer Noire,350506,8,23.68
+53,Rize,Mer Noire,350506,9,21.01
+53,Rize,Mer Noire,350506,10,16.53
+53,Rize,Mer Noire,350506,11,12.55
+53,Rize,Mer Noire,350506,12,9.41
+55,Samsun,Mer Noire,1377546,1,7.79
+55,Samsun,Mer Noire,1377546,2,8.13
+55,Samsun,Mer Noire,1377546,3,8.51
+55,Samsun,Mer Noire,1377546,4,12.79
+55,Samsun,Mer Noire,1377546,5,15.56
+55,Samsun,Mer Noire,1377546,6,20.99
+55,Samsun,Mer Noire,1377546,7,24.22
+55,Samsun,Mer Noire,1377546,8,24.65
+55,Samsun,Mer Noire,1377546,9,21.4
+55,Samsun,Mer Noire,1377546,10,16.93
+55,Samsun,Mer Noire,1377546,11,12.88
+55,Samsun,Mer Noire,1377546,12,10.68
+57,Sinop,Mer Noire,229716,1,7.88
+57,Sinop,Mer Noire,229716,2,7.86
+57,Sinop,Mer Noire,229716,3,8.2
+57,Sinop,Mer Noire,229716,4,11.59
+57,Sinop,Mer Noire,229716,5,14.98
+57,Sinop,Mer Noire,229716,6,20.88
+57,Sinop,Mer Noire,229716,7,24.47
+57,Sinop,Mer Noire,229716,8,25.15
+57,Sinop,Mer Noire,229716,9,21.89
+57,Sinop,Mer Noire,229716,10,17.67
+57,Sinop,Mer Noire,229716,11,13.52
+57,Sinop,Mer Noire,229716,12,10.69
+60,Tokat,Mer Noire,606934,1,3.07
+60,Tokat,Mer Noire,606934,2,3.44
+60,Tokat,Mer Noire,606934,3,6.53
+60,Tokat,Mer Noire,606934,4,13.04
+60,Tokat,Mer Noire,606934,5,15.7
+60,Tokat,Mer Noire,606934,6,20.21
+60,Tokat,Mer Noire,606934,7,22.34
+60,Tokat,Mer Noire,606934,8,23.44
+60,Tokat,Mer Noire,606934,9,19.95
+60,Tokat,Mer Noire,606934,10,14.75
+60,Tokat,Mer Noire,606934,11,8.98
+60,Tokat,Mer Noire,606934,12,5.52
+61,Trabzon,Mer Noire,824352,1,7.87
+61,Trabzon,Mer Noire,824352,2,8.22
+61,Trabzon,Mer Noire,824352,3,8.94
+61,Trabzon,Mer Noire,824352,4,13.76
+61,Trabzon,Mer Noire,824352,5,16.09
+61,Trabzon,Mer Noire,824352,6,21.01
+61,Trabzon,Mer Noire,824352,7,23.29
+61,Trabzon,Mer Noire,824352,8,24.24
+61,Trabzon,Mer Noire,824352,9,21.49
+61,Trabzon,Mer Noire,824352,10,17.08
+61,Trabzon,Mer Noire,824352,11,13.24
+61,Trabzon,Mer Noire,824352,12,10.41
+67,Zonguldak,Mer Noire,591492,1,6.61
+67,Zonguldak,Mer Noire,591492,2,7.5
+67,Zonguldak,Mer Noire,591492,3,7.92
+67,Zonguldak,Mer Noire,591492,4,12.47
+67,Zonguldak,Mer Noire,591492,5,15.91
+67,Zonguldak,Mer Noire,591492,6,20.42
+67,Zonguldak,Mer Noire,591492,7,23.06
+67,Zonguldak,Mer Noire,591492,8,23.75
+67,Zonguldak,Mer Noire,591492,9,20.42
+67,Zonguldak,Mer Noire,591492,10,16.15
+67,Zonguldak,Mer Noire,591492,11,11.9
+67,Zonguldak,Mer Noire,591492,12,9.67
+19,Çorum,Mer Noire,528351,1,0.6
+19,Çorum,Mer Noire,528351,2,2.27
+19,Çorum,Mer Noire,528351,3,4.85
+19,Çorum,Mer Noire,528351,4,11.11
+19,Çorum,Mer Noire,528351,5,14.49
+19,Çorum,Mer Noire,528351,6,18.98
+19,Çorum,Mer Noire,528351,7,21.86
+19,Çorum,Mer Noire,528351,8,22.72
+19,Çorum,Mer Noire,528351,9,18.38
+19,Çorum,Mer Noire,528351,10,12.87
+19,Çorum,Mer Noire,528351,11,6.59
+19,Çorum,Mer Noire,528351,12,3.02
+1,Adana,Méditerranée,2270298,1,10.04
+1,Adana,Méditerranée,2270298,2,10.61
+1,Adana,Méditerranée,2270298,3,13.05
+1,Adana,Méditerranée,2270298,4,18.08
+1,Adana,Méditerranée,2270298,5,21.84
+1,Adana,Méditerranée,2270298,6,25.93
+1,Adana,Méditerranée,2270298,7,29.56
+1,Adana,Méditerranée,2270298,8,29.83
+1,Adana,Méditerranée,2270298,9,27.11
+1,Adana,Méditerranée,2270298,10,22.82
+1,Adana,Méditerranée,2270298,11,16.54
+1,Adana,Méditerranée,2270298,12,12.18
+7,Antalya,Méditerranée,2696249,1,10.16
+7,Antalya,Méditerranée,2696249,2,10.66
+7,Antalya,Méditerranée,2696249,3,12.24
+7,Antalya,Méditerranée,2696249,4,16.85
+7,Antalya,Méditerranée,2696249,5,21.27
+7,Antalya,Méditerranée,2696249,6,25.65
+7,Antalya,Méditerranée,2696249,7,30.8
+7,Antalya,Méditerranée,2696249,8,29.53
+7,Antalya,Méditerranée,2696249,9,26.48
+7,Antalya,Méditerranée,2696249,10,21.57
+7,Antalya,Méditerranée,2696249,11,15.96
+7,Antalya,Méditerranée,2696249,12,12.25
+15,Burdur,Méditerranée,277452,1,3.89
+15,Burdur,Méditerranée,277452,2,4.83
+15,Burdur,Méditerranée,277452,3,6.71
+15,Burdur,Méditerranée,277452,4,13.03
+15,Burdur,Méditerranée,277452,5,17.38
+15,Burdur,Méditerranée,277452,6,21.52
+15,Burdur,Méditerranée,277452,7,25.96
+15,Burdur,Méditerranée,277452,8,26.6
+15,Burdur,Méditerranée,277452,9,21.94
+15,Burdur,Méditerranée,277452,10,16.54
+15,Burdur,Méditerranée,277452,11,10.57
+15,Burdur,Méditerranée,277452,12,6.86
+31,Hatay,Méditerranée,1544640,1,9.29
+31,Hatay,Méditerranée,1544640,2,10.16
+31,Hatay,Méditerranée,1544640,3,12.98
+31,Hatay,Méditerranée,1544640,4,18.26
+31,Hatay,Méditerranée,1544640,5,22.14
+31,Hatay,Méditerranée,1544640,6,26.1
+31,Hatay,Méditerranée,1544640,7,29.28
+31,Hatay,Méditerranée,1544640,8,29.41
+31,Hatay,Méditerranée,1544640,9,27.02
+31,Hatay,Méditerranée,1544640,10,22.54
+31,Hatay,Méditerranée,1544640,11,16.03
+31,Hatay,Méditerranée,1544640,12,11.41
+32,Isparta,Méditerranée,449777,1,2.38
+32,Isparta,Méditerranée,449777,2,3.23
+32,Isparta,Méditerranée,449777,3,5.22
+32,Isparta,Méditerranée,449777,4,11.32
+32,Isparta,Méditerranée,449777,5,15.6
+32,Isparta,Méditerranée,449777,6,19.94
+32,Isparta,Méditerranée,449777,7,24.58
+32,Isparta,Méditerranée,449777,8,25.16
+32,Isparta,Méditerranée,449777,9,20.41
+32,Isparta,Méditerranée,449777,10,14.69
+32,Isparta,Méditerranée,449777,11,8.78
+32,Isparta,Méditerranée,449777,12,5.15
+46,Kahramanmaraş,Méditerranée,1116618,1,5.48
+46,Kahramanmaraş,Méditerranée,1116618,2,6.46
+46,Kahramanmaraş,Méditerranée,1116618,3,9.21
+46,Kahramanmaraş,Méditerranée,1116618,4,15.36
+46,Kahramanmaraş,Méditerranée,1116618,5,18.95
+46,Kahramanmaraş,Méditerranée,1116618,6,24.24
+46,Kahramanmaraş,Méditerranée,1116618,7,28.36
+46,Kahramanmaraş,Méditerranée,1116618,8,28.34
+46,Kahramanmaraş,Méditerranée,1116618,9,24.82
+46,Kahramanmaraş,Méditerranée,1116618,10,19.82
+46,Kahramanmaraş,Méditerranée,1116618,11,12.88
+46,Kahramanmaraş,Méditerranée,1116618,12,8.24
+33,Mersin,Méditerranée,1938389,1,10.63
+33,Mersin,Méditerranée,1938389,2,10.91
+33,Mersin,Méditerranée,1938389,3,13.28
+33,Mersin,Méditerranée,1938389,4,18.17
+33,Mersin,Méditerranée,1938389,5,21.56
+33,Mersin,Méditerranée,1938389,6,25.37
+33,Mersin,Méditerranée,1938389,7,28.54
+33,Mersin,Méditerranée,1938389,8,28.95
+33,Mersin,Méditerranée,1938389,9,26.64
+33,Mersin,Méditerranée,1938389,10,22.63
+33,Mersin,Méditerranée,1938389,11,16.99
+33,Mersin,Méditerranée,1938389,12,12.91
+80,Osmaniye,Méditerranée,557666,1,9.76
+80,Osmaniye,Méditerranée,557666,2,10.43
+80,Osmaniye,Méditerranée,557666,3,12.55
+80,Osmaniye,Méditerranée,557666,4,17.84
+80,Osmaniye,Méditerranée,557666,5,21.09
+80,Osmaniye,Méditerranée,557666,6,24.9
+80,Osmaniye,Méditerranée,557666,7,28.41
+80,Osmaniye,Méditerranée,557666,8,28.62
+80,Osmaniye,Méditerranée,557666,9,26.18
+80,Osmaniye,Méditerranée,557666,10,22.25
+80,Osmaniye,Méditerranée,557666,11,16.25
+80,Osmaniye,Méditerranée,557666,12,12.2
+3,Afyonkarahisar,Égée,751344,1,0.38
+3,Afyonkarahisar,Égée,751344,2,1.91
+3,Afyonkarahisar,Égée,751344,3,4.26
+3,Afyonkarahisar,Égée,751344,4,10.99
+3,Afyonkarahisar,Égée,751344,5,14.82
+3,Afyonkarahisar,Égée,751344,6,18.79
+3,Afyonkarahisar,Égée,751344,7,23.1
+3,Afyonkarahisar,Égée,751344,8,23.89
+3,Afyonkarahisar,Égée,751344,9,18.76
+3,Afyonkarahisar,Égée,751344,10,12.85
+3,Afyonkarahisar,Égée,751344,11,6.92
+3,Afyonkarahisar,Égée,751344,12,3.44
+9,Aydın,Égée,1161702,1,8.06
+9,Aydın,Égée,1161702,2,9.24
+9,Aydın,Égée,1161702,3,10.83
+9,Aydın,Égée,1161702,4,16.25
+9,Aydın,Égée,1161702,5,21.31
+9,Aydın,Égée,1161702,6,26.47
+9,Aydın,Égée,1161702,7,31.27
+9,Aydın,Égée,1161702,8,30.38
+9,Aydın,Égée,1161702,9,26.08
+9,Aydın,Égée,1161702,10,20.49
+9,Aydın,Égée,1161702,11,14.59
+9,Aydın,Égée,1161702,12,10.76
+20,Denizli,Égée,1059082,1,6.13
+20,Denizli,Égée,1059082,2,7.7
+20,Denizli,Égée,1059082,3,9.94
+20,Denizli,Égée,1059082,4,16.46
+20,Denizli,Égée,1059082,5,20.99
+20,Denizli,Égée,1059082,6,25.53
+20,Denizli,Égée,1059082,7,30.01
+20,Denizli,Égée,1059082,8,29.7
+20,Denizli,Égée,1059082,9,24.94
+20,Denizli,Égée,1059082,10,19.16
+20,Denizli,Égée,1059082,11,12.96
+20,Denizli,Égée,1059082,12,9.11
+43,Kütahya,Égée,575674,1,0.68
+43,Kütahya,Égée,575674,2,2.61
+43,Kütahya,Égée,575674,3,4.41
+43,Kütahya,Égée,575674,4,10.53
+43,Kütahya,Égée,575674,5,14.68
+43,Kütahya,Égée,575674,6,18.59
+43,Kütahya,Égée,575674,7,22.05
+43,Kütahya,Égée,575674,8,22.68
+43,Kütahya,Égée,575674,9,18.17
+43,Kütahya,Égée,575674,10,12.78
+43,Kütahya,Égée,575674,11,7.13
+43,Kütahya,Égée,575674,12,3.92
+45,Manisa,Égée,1475716,1,7.31
+45,Manisa,Égée,1475716,2,8.52
+45,Manisa,Égée,1475716,3,10.24
+45,Manisa,Égée,1475716,4,15.64
+45,Manisa,Égée,1475716,5,20.7
+45,Manisa,Égée,1475716,6,25.57
+45,Manisa,Égée,1475716,7,29.11
+45,Manisa,Égée,1475716,8,29.01
+45,Manisa,Égée,1475716,9,24.6
+45,Manisa,Égée,1475716,10,18.97
+45,Manisa,Égée,1475716,11,13.52
+45,Manisa,Égée,1475716,12,10.21
+48,Muğla,Égée,1066736,1,6.34
+48,Muğla,Égée,1066736,2,7.11
+48,Muğla,Égée,1066736,3,8.42
+48,Muğla,Égée,1066736,4,13.56
+48,Muğla,Égée,1066736,5,18.39
+48,Muğla,Égée,1066736,6,23.1
+48,Muğla,Égée,1066736,7,28.01
+48,Muğla,Égée,1066736,8,27.12
+48,Muğla,Égée,1066736,9,22.94
+48,Muğla,Égée,1066736,10,17.67
+48,Muğla,Égée,1066736,11,12.16
+48,Muğla,Égée,1066736,12,8.7
+64,Uşak,Égée,377001,1,2.54
+64,Uşak,Égée,377001,2,3.91
+64,Uşak,Égée,377001,3,5.53
+64,Uşak,Égée,377001,4,11.56
+64,Uşak,Égée,377001,5,15.97
+64,Uşak,Égée,377001,6,20.3
+64,Uşak,Égée,377001,7,24.7
+64,Uşak,Égée,377001,8,25.2
+64,Uşak,Égée,377001,9,20.35
+64,Uşak,Égée,377001,10,14.92
+64,Uşak,Égée,377001,11,9.34
+64,Uşak,Égée,377001,12,5.53
+35,İzmir,Égée,4479525,1,9.07
+35,İzmir,Égée,4479525,2,10.05
+35,İzmir,Égée,4479525,3,11.37
+35,İzmir,Égée,4479525,4,16.3
+35,İzmir,Égée,4479525,5,20.95
+35,İzmir,Égée,4479525,6,26.0
+35,İzmir,Égée,4479525,7,30.03
+35,İzmir,Égée,4479525,8,29.44
+35,İzmir,Égée,4479525,9,25.31
+35,İzmir,Égée,4479525,10,20.1
+35,İzmir,Égée,4479525,11,14.86
+35,İzmir,Égée,4479525,12,11.9
