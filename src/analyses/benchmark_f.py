@@ -167,6 +167,23 @@ def ajouter_categories(df: DataFrame) -> DataFrame:
     )
 
 
+def obtenir_gc_time_ms(spark: SparkSession) -> int:
+    """Retourne le temps total de GC de la JVM en millisecondes."""
+    beans = (
+        spark.sparkContext._jvm
+        .java.lang.management.ManagementFactory
+        .getGarbageCollectorMXBeans()
+    )
+
+    total = 0
+    for i in range(beans.size()):
+        temps = beans.get(i).getCollectionTime()
+        if temps > 0:
+            total += temps
+
+    return total
+
+
 def mesurer_execution(fonction, *args) -> tuple[float, int]:
     """Mesure le temps réel en forçant le calcul des colonnes transformées."""
     debut = time.perf_counter()
@@ -254,17 +271,24 @@ def executer_benchmark_transformations(
     for nom, methode in methodes:
         print(f"\n--- Méthode : {nom} ---")
         durees = []
+        gc_durees = []
 
         for repetition in range(1, 6):
+            gc_avant = obtenir_gc_time_ms(spark)
             duree, lignes = mesurer_execution(methode, df_brut)
+            gc_apres = obtenir_gc_time_ms(spark)
+
             durees.append(duree)
+            gc_durees.append(max(0, gc_apres - gc_avant) / 1000)
 
             print(
                 f"Exécution {repetition}/5 : "
-                f"{duree:.3f} s | {lignes} lignes"
+                f"{duree:.3f} s | {lignes} lignes | "
+                f"GC : {gc_durees[-1]:.3f} s"
             )
 
         premiere, mediane = calculer_statistiques(durees)
+        gc_mediane = statistics.median(gc_durees)
 
         resultats.append({
             "tache": "F1",
@@ -272,7 +296,7 @@ def executer_benchmark_transformations(
             "volume": "2024",
             "premiere_execution_s": round(premiere, 3),
             "mediane_5_executions_s": round(mediane, 3),
-            "gc_time_s": "",
+            "gc_time_s": round(gc_mediane, 3),
         })
 
         print(f"Première exécution : {premiere:.3f} s")
@@ -315,8 +339,10 @@ def executer_benchmark_broadcast(
         ]:
             print(f"\n--- {nom} ---")
             durees = []
+            gc_durees = []
 
             for repetition in range(1, 6):
+                gc_avant = obtenir_gc_time_ms(spark)
                 debut = time.perf_counter()
 
                 if utiliser_broadcast:
@@ -336,11 +362,18 @@ def executer_benchmark_broadcast(
                 df_joint.writeTo(TABLE_BENCH_JOIN).createOrReplace()
 
                 duree = time.perf_counter() - debut
-                durees.append(duree)
+                gc_apres = obtenir_gc_time_ms(spark)
 
-                print(f"Exécution {repetition}/5 : {duree:.3f} s")
+                durees.append(duree)
+                gc_durees.append(max(0, gc_apres - gc_avant) / 1000)
+
+                print(
+                    f"Exécution {repetition}/5 : {duree:.3f} s | "
+                    f"GC : {gc_durees[-1]:.3f} s"
+                )
 
             premiere, mediane = calculer_statistiques(durees)
+            gc_mediane = statistics.median(gc_durees)
 
             resultats.append({
                 "tache": "F2",
@@ -348,7 +381,7 @@ def executer_benchmark_broadcast(
                 "volume": str(annee) if annee else "2020-2024",
                 "premiere_execution_s": round(premiere, 3),
                 "mediane_5_executions_s": round(mediane, 3),
-                "gc_time_s": "",
+                "gc_time_s": round(gc_mediane, 3),
             })
 
     finally:
