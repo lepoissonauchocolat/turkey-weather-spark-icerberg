@@ -11,7 +11,7 @@ from typing import Any
 
 from pyspark.sql import SparkSession
 
-from src.commun.config import DIR_WAREHOUSE, ICEBERG_CATALOG, ICEBERG_NAMESPACE
+from src.commun.config import DIR_WAREHOUSE, ICEBERG_CATALOG, ICEBERG_NAMESPACE, RACINE_PROJET
 
 
 def creer_spark_session(
@@ -22,9 +22,12 @@ def creer_spark_session(
 ) -> SparkSession:
     """Initialise une SparkSession configurée avec le catalogue Apache Iceberg `local`."""
     DIR_WAREHOUSE.mkdir(parents=True, exist_ok=True)
+    dir_spark_events = RACINE_PROJET / "resultats" / "spark-events"
+    dir_spark_events.mkdir(parents=True, exist_ok=True)
 
     master_eff = master or os.getenv("SPARK_MASTER", "local[4]")
     mem_eff = driver_memory or os.getenv("SPARK_DRIVER_MEMORY", "2g")
+    eventlog_dir = os.getenv("SPARK_EVENTLOG_DIR", f"file://{dir_spark_events}")
 
     builder = (
         SparkSession.builder.appName(app_name)
@@ -47,12 +50,12 @@ def creer_spark_session(
         .config("spark.sql.adaptive.coalescePartitions.enabled", "true")
         .config("spark.sql.adaptive.skewJoin.enabled", "true")
         .config("spark.sql.optimizer.dynamicPartitionPruning.enabled", "true")
-        # Ressources locales et accès Spark UI depuis l'hôte Docker
+        # Ressources locales, Spark UI et journalisation History Server
         .config("spark.driver.memory", mem_eff)
         .config("spark.driver.bindAddress", "0.0.0.0")
         .config("spark.ui.port", os.getenv("SPARK_UI_PORT", "4040"))
-         .config("spark.eventLog.enabled", "true")
-        .config("spark.eventLog.dir", "file:///app/resultats/spark-events")
+        .config("spark.eventLog.enabled", "true")
+        .config("spark.eventLog.dir", eventlog_dir)
     )
 
     if extra_configs:

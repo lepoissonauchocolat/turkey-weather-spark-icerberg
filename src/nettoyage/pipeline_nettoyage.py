@@ -58,6 +58,7 @@ def executer_etape_c(
     chemin_villes: Path = CHEMIN_VILLES_REF,
     dir_open_meteo: Path = DIR_OPEN_METEO,
     annee_filtre: int | None = None,
+    mode_ecriture: str = "replace",
 ) -> dict[str, Any]:
     """Exécute l'intégralité de l'étape C et retourne le bilan chiffré."""
     bilan: dict[str, Any] = {
@@ -68,6 +69,7 @@ def executer_etape_c(
             "Chaud": f">= {SEUIL_CHAUD_MIN_C} °C",
         },
         "annee_filtre": annee_filtre,
+        "mode_ecriture": mode_ecriture,
     }
 
     # -------------------------------------------------------------------------
@@ -124,13 +126,21 @@ def executer_etape_c(
         df_meteo_horaire = nettoyer_et_enrichir_meteo(df_canon, mode_streaming=False)
 
         # Tri par colonne de partition + buffers Parquet dimensionnés pour petites partitions (évite OOM)
-        (
+        writer_horaire = (
             df_meteo_horaire.repartition(8, "date_mesure")
             .sortWithinPartitions("date_mesure", "ville_id", "horodatage")
             .writeTo(TABLE_METEO_HORAIRE)
-            
-            .append()
         )
+        if mode_ecriture == "append" and spark.catalog.tableExists(TABLE_METEO_HORAIRE):
+            writer_horaire.append()
+        else:
+            (
+                writer_horaire.tableProperty("write.parquet.row-group-size-bytes", "8388608")
+                .tableProperty("write.parquet.page-size-bytes", "65536")
+                .tableProperty("write.distribution-mode", "none")
+                .partitionedBy("date_mesure")
+                .createOrReplace()
+            )
     finally:
         df_canon.unpersist()
     duree_horaire = round(time.perf_counter() - t1, 2)
@@ -183,18 +193,31 @@ def executer_etape_c(
         how="inner",
     )
 
-    
-    # Tri sur (date_mesure, ville) + buffers Parquet
+    # Tri sur (date_mesure, ville) + buffers Parquet dimensionnés pour petites partitions
     logger.info("Écriture partitionnée de %s (date_mesure, ville)...", TABLE_METEO_HORAIRE_VILLES)
-    (
-        df_joint.repartition(64, "date_mesure", "ville")
+    writer_joint = (
+        df_joint.repartition(16, "date_mesure")
         .sortWithinPartitions("date_mesure", "ville", "horodatage")
         .writeTo(TABLE_METEO_HORAIRE_VILLES)
-        
-        .append()
     )
+    if mode_ecriture == "append" and spark.catalog.tableExists(TABLE_METEO_HORAIRE_VILLES):
+        writer_joint.append()
+    else:
+        (
+            writer_joint.tableProperty("write.parquet.row-group-size-bytes", "8388608")
+            .tableProperty("write.parquet.page-size-bytes", "65536")
+            .tableProperty("write.distribution-mode", "none")
+            .partitionedBy("date_mesure", "ville")
+            .createOrReplace()
+        )
 
-    nb_jointure_ville_id = spark.table(TABLE_METEO_HORAIRE_VILLES).count()
+    df_joint_ecrit = spark.table(TABLE_METEO_HORAIRE_VILLES)
+    nb_jointure_total = df_joint_ecrit.count()
+    nb_jointure_ville_id = (
+        df_joint_ecrit.filter(F.year("date_mesure") == annee_filtre).count()
+        if annee_filtre is not None
+        else nb_jointure_total
+    )
     duree_jointure = round(time.perf_counter() - t2, 2)
     logger.info(
         "Table %s écrite (%d lignes, partitionnée par date_mesure puis ville) en %.2f s.",
@@ -254,13 +277,19 @@ def main() -> int:
         "--annee",
         type=int,
         default=None,
-        help="Filtrer sur une seule année (ex. 2024 pour un test rapide ; défaut : toutes 2020–2024)",
+        help="Filtrer sur une seule année (ex. 2024 pour un chargement par année ; défaut : toutes 2020–2024)",
+    )
+    parser.add_argument(
+        "--mode",
+        choices=["replace", "append"],
+        default="replace",
+        help="Mode d'écriture Iceberg : `replace` (défaut, crée/remplace) ou `append` (ajout incrémental par année)",
     )
     args = parser.parse_args()
 
     spark = creer_spark_session("INF438-EtapeC-Nettoyage-Iceberg")
     try:
-        bilan = executer_etape_c(spark, annee_filtre=args.annee)
+        bilan = executer_etape_c(spark, annee_filtre=args.annee, mode_ecriture=args.mode)
         print("=" * 72)
         print("BILAN DE L'ÉTAPE C — NETTOYAGE ET TABLES APACHE ICEBERG")
         print("=" * 72)

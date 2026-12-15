@@ -204,15 +204,6 @@ def mesurer_execution(fonction, *args) -> tuple[float, int]:
 
 
 def calculer_statistiques(durees: list[float]) -> tuple[float, float]:
-    """Retourne la première durée et la médiane des répétitions."""
-    premiere_execution = durees[0]
-    mediane = statistics.median(durees)
-
-    return premiere_execution, mediane
-
-
-
-def calculer_statistiques(durees: list[float]) -> tuple[float, float]:
     """Retourne la première durée et la médiane des cinq répétitions."""
     premiere_execution = durees[0]
     mediane = statistics.median(durees)
@@ -485,7 +476,7 @@ def executer_benchmark_volume(spark: SparkSession) -> list[dict]:
 
         resultats.append({
             "tache": "T3",
-            "variante": "Jointure sans broadcast",
+            "variante": "Jointure et écriture (non partitionnée)",
             "volume": nom_volume,
             "premiere_execution_s": round(premiere, 3),
             "mediane_5_executions_s": round(mediane, 3),

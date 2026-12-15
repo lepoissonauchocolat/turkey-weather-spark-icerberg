@@ -212,7 +212,9 @@ def generer_diagramme_conditions(dir_analyses: Path) -> None:
         t.set_fontweight("bold")
 
     legendes = [
-        f"{row['condition_meteo']} — {row['part_pct']:.1f} % ({int(row['nb_mesures']):,})".replace(",", " ")
+        f"{row['condition_meteo']} — {row['part_pct']:.1f} % ({int(row['nb_mesures']):,})".replace(
+            f"({int(row['nb_mesures']):,})", f"({int(row['nb_mesures']):,})".replace(",", " ")
+        )
         for _, row in df_plot.iterrows()
     ]
     ax.legend(

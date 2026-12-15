@@ -5,6 +5,7 @@
 # Fichiers d'énoncé / article de référence (ne pas publier)
 Projet6.pdf
 Article6 2.pdf
+*.pptx
 
 # Fichiers métadonnées Windows/WSL
 *:Zone.Identifier
